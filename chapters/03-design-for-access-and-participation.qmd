@@ -118,6 +118,8 @@ Accessibility is also a civil rights obligation in the United States. Title II o
 
 ### Accessibility Checks and Supporting Tools
 
+Check the route into the activity as well as the material. Ask a learner to find the task, sign in, and return to their work. A second platform can introduce a barrier even when the activity itself is accessible. Compare the number of steps and account requirements with a supported option from [Chapter 2](02-choose-technology-with-purpose.qmd#start-with-the-institutional-ecosystem).
+
 #### Keyboard Navigation
 
 Try the actual task using only a keyboard. For a web tool, use Tab or Shift+Tab to move among controls, then use the appropriate key to activate them. Check whether you can tell which control has focus, open the comment, reach the reply field, submit a reply, and return to the passage. Record where you get stuck and which learner action that affects (World Wide Web Consortium, n.d.).

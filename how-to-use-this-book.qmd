@@ -8,7 +8,7 @@ You’ll also follow Ms. Rivera, a fictional seventh-grade science teacher. Her 
 
 ![Seven chapters move from setting a goal through tool testing, access, responsible use, evidence, revision, and professional sharing. A return arrow shows that evidence can send you back to earlier decisions.](figures/00-lesson-design-map.png)
 
-*Figure. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it.*
+*Figure. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it. For example, a trial might reveal that an extra login limits participation or that a tool collects more data than the activity needs.*
 
 | Chapter | Topics | What to carry forward |
 |---|---|---|

@@ -111,7 +111,7 @@ Create a one-page trial and revision record for your lesson.
 
 1. **Plan the trial.** Identify a consequential segment, the people and conditions you can use, one focused question, and what you’ll ask an observer to record.
 2. **Interpret the evidence.** Run the segment if you can. Record one observation against a criterion from your tool decision record. Explain what it suggests about the lesson or tool and what evidence you’d need to address learning in the intended setting. If you use a fictional observation to rehearse the process, label it as fictional.
-3. **Revise and retest.** Change one feature of the lesson in response to the observation. Document the reason and name a result you’ll look for in a recheck.
+3. **Revise and retest.** Change one feature of the lesson in response to the observation. Document the reason and name a result you’ll look for in a recheck. Check for an unintended effect, such as time lost switching platforms, uneven access, or work visible beyond the intended audience.
 
 ### Dig Deeper
 

@@ -23,14 +23,14 @@ Use with [Chapter 2’s tool decision record](chapters/02-choose-technology-with
 
 | Prompt | Your notes |
 |---|---|
-| What options fit the goal and setting? Include a low-tech option where it makes sense. | |
+| What approved option can you adapt? What gap remains, and who can help you address it? Include a low-tech option where it makes sense. | |
 | What can learners do with each option? Which of the 4Cs matters here, and what would show it in learner work? | |
 | What claim are you relying on? What would a representative learner task let you check? | |
 | Where might learners encounter a barrier? What access, privacy, safety, or other concern could change your choice? | |
 | What questions do engagement, representation, and action and expression raise? Which UDL consideration will you act on first, and why? | |
 | What did you try, what happened, and what did you still need to check? | |
 | What did you revise to improve access? What did your recheck show, and what will you ask learners after use? | |
-| What safeguards, reuse terms, and any AI-use expectations apply? How will you verify them? | |
+| What information is necessary, and which tool, account, and audience are authorized for it? What safeguards, reuse terms, and AI-use expectations apply? | |
 | What do you choose provisionally? What cost, support, or access change would lead you to reconsider? | |
 
 ## Trial, Revision, and Sharing Record
@@ -42,6 +42,6 @@ Use with [Chapter 6’s trial and revision record](chapters/06-teach-evaluate-an
 | What short segment will you try, with whom, and under what conditions? | |
 | What question will the trial help answer? What should an observer record? | |
 | What happened? What does it suggest about the tool or activity? What did learner work show, if available? | |
-| What will you change, and why? What will you look for in the next test? | |
+| What will you change, and why? What improvement or unintended effect will you look for in the next test? | |
 | Who could use or question what learners produce? What can learners share, and how would they respond to a question? | |
 | What evidence can you share with colleagues? What should they check in their setting, and what feedback would help you? | |

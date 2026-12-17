@@ -131,6 +131,16 @@ Use **Do No Harm** as a check before committing to a tool. Ask who could be excl
 
 She could use a school-supported shared text, if available, or exchange paper excerpts with space for a response and revision. Imagine a colleague sharing a workflow where students post an explanation, reply, and revise. Ms. Rivera can borrow that sequence and try it in both formats. She records which idea came from the colleague and checks whether it fits her learners and schedule.
 
+#### Start with the Institutional Ecosystem
+
+An **institutional technology ecosystem** is the set of tools, accounts, support, and rules that shape how people use technology in a school or program. Ask what your institution provides, what it supports, and what it approves for your activity. A tool can be available on a device without being approved for student use. A school-managed account may have different sharing controls, support, and contract terms from a personal account for the same product.
+
+Start with a tool learners already know. Ms. Rivera can turn a supported shared document into an annotation space by numbering observations and leaving a reply area beside each one. She learns to manage access and recover a prior version, skills she can reuse in other lessons. Test whether the setup works with assistive technology, school devices, and the course platform. Ask who can access the work, what the license covers, what it costs, whether you can export the work, and who can help if the tool stops working. Count the burden of one more login, inbox, or place to find directions for learners, families, and teachers.
+
+**Decide whether to request a new tool.** Suppose students can post replies in the shared document, but the replies become difficult to connect to the right observation. What would justify asking the school to consider another tool?
+
+*Sample reasoning.* I’d test labeled reply spaces and check whether students can find the observation and revise with the available tools. If the barrier persists and matters to the goal, I’d bring that evidence, the options I tried, and a proposed test to my mentor teacher or the person who reviews tools. I’d ask how accessibility, privacy, security, licensing, and support are reviewed before involving students. I can redesign the task while the school decides whether to adopt a new tool. [Chapter 4 explains how to check what information a tool can receive](04-teach-digital-citizenship-and-use-technology-responsibly.qmd#what-can-you-share-with-a-tool).
+
 ### A Test from the Learner’s Position
 
 #### Learner Permissions and Devices
@@ -157,6 +167,7 @@ Here is the record she could carry into that trial. The test results inform a ch
 | **Provisional choice** | Try the shared version for one brief exchange if students can reach the reply easily and find the relevant observation. Keep the paper exchange ready. |
 | **What would change my choice** | If learners need repeated help finding the passage or run out of revision time, simplify the layout or switch to paper. Before relying on the shared record for follow-up, check whether a different pair can reopen a question and find its observation. Examine a separate explanation for evidence of each learner’s reasoning. |
 | **4Cs and Do No Harm** | Check whether a partner’s question prompts the learner to explain the evidence more clearly. Use school-supported accounts and check who can reach and read the replies. Keep the paper exchange available if access or permissions get in the way. |
+| **Institutional fit and next step** | Use the school workspace with existing accounts. Test numbered passages and reply spaces before asking students to learn another platform. If those changes fail, document the barrier and ask the school’s technology lead about approved options. |
 
 **Adapt the record to another setting.** Imagine you’re leading a short workshop where participants compare two sets of instructions for the same workplace task. They need to explain which instructions would help prevent a common error. Which criteria from Ms. Rivera’s record can you reuse? What would you change if participants have shared devices?
 
@@ -170,7 +181,7 @@ Here is the record she could carry into that trial. The test results inform a ch
 
 Add a tool decision record to your lesson sketch.
 
-1. **Fit.** Compare two plausible approaches using TPACK and XK. Explain how the content, teaching approach, and technology fit together in the option you favor. Name one finding about your setting that affects the choice and explain why.
+1. **Fit.** Compare two plausible approaches using TPACK and XK. Explain how the content and teaching approach fit the option you favor. Identify an available tool you could adapt and one institutional condition that affects your choice, such as account access, support, or the burden of an extra login.
 2. **Task design.** Describe what learners do in both versions. Use SAMR to explain what changes when technology is introduced and why the change matters for the goal.
 3. **Test and choice.** Write two or three criteria, including a relevant 4C and a Do No Harm check. Try a representative task with the tools and access you can verify, and compare the result with your alternative. Choose an approach provisionally. Record what remains untested and what you’ll look for after use.
 

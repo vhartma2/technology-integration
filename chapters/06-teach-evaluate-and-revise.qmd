@@ -4,9 +4,7 @@ Ms. Rivera has seven minutes set aside for students to read a partner’s garden
 
 A small trial gives you a chance to investigate a question like this while you can still change the lesson. Bring your tool decision record and assessment plan. You’ll decide what to observe, what the observations can tell you, and which revision to try next.
 
-![Two adult colleagues try the garden task at a laptop while Ms. Rivera takes notes on a clipboard.](../figures/06-rivera-peer-rehearsal.png)
-
-*Ms. Rivera observes a peer rehearsal before trying the activity with students. Illustration of the fictional case.*
+![Ms. Rivera observes a peer rehearsal before trying the activity with students. Illustration of the fictional case.](../figures/06-rivera-peer-rehearsal.png){fig-alt="Two adult colleagues try the garden task at a laptop while Ms. Rivera takes notes on a clipboard."}
 
 ## Learning Outcomes
 
@@ -64,6 +62,12 @@ You can use a peer trial to check whether directions are clear, materials are us
 
 With students, Ms. Rivera will check two kinds of evidence. To understand participation and tool performance, she’ll record whether students can find the observation and respond, and ask where they needed help. To understand learning, she’ll use [Chapter 5’s criteria](05-gather-and-interpret-evidence-of-learning.qmd#evidence-that-matches-the-goal) to examine individual explanations. A completed reply tells her that a student reached the reply stage. The reply or revision may also contain reasoning she can assess. If several students produce strong explanations, she can describe what they demonstrated in this lesson. To tell whether the tool itself helped, she would need evidence that addresses other possible explanations, such as the modeled reply, additional practice, or the revised layout.
 
+::: {.callout-note title="Developmental Considerations"}
+**What did your colleagues already know how to do?** A colleague may reopen a document without thinking about it. Two students in the same class might know different ways to get back to their work. Ask each to show you where they’d start after a break.
+
+If you’re trying a teacher-led activity in early childhood, you might reopen a garden photo yourself. Can the children pick up their comparison where they left off? In Ms. Rivera’s class, can partners return to a saved question and use it to revise? Decide whose actions you need to observe before timing the trial.
+:::
+
 **Match the conclusion to the evidence.** Both colleagues submitted a reply. One explained the connection between an observation and the claim. What could you report to another teacher?
 
 *Sample reasoning.* Both colleagues reached the response space in this setup, and one response contained reasoning that the assessment could capture. I’d report those observations and check access and student explanations during the lesson before drawing conclusions about how the activity works with the class.
@@ -82,15 +86,23 @@ Record the before and after, why you made the change, and what would persuade yo
 
 #### From Observation to Recheck
 
-![A left-to-right loop connects an observation from the trial, a targeted change, and a recheck that informs the next revision.](../figures/06-observation-to-recheck.png)
-
-*Figure 6.1. Use an observation from the trial to choose a change, then use the recheck to decide what to revise next.*
+![Figure 6.1. Use an observation from the trial to choose a change, then use the recheck to decide what to revise next.](../figures/06-observation-to-recheck.png){fig-alt="A left-to-right loop connects an observation from the trial, a targeted change, and a recheck that informs the next revision."}
 
 The figure follows one change from the rehearsal to the next test. A colleague lost time finding the observation, so Ms. Rivera moved the number beside the explanation. She’ll check whether learners can find it independently and still have time to revise. She’ll use that evidence to decide what to do next.
 
 **Choose one change to try first.** One observer suggests extending the activity. Another suggests moving the observation number closer to the explanation. Which change would you try first and what result would you look for?
 
 *Sample reasoning.* I’d move the number and rerun the exchange because the observer noted a specific navigation problem. If participants find the observation independently and still need more time to reason or revise, I’d reconsider the time allocation.
+
+#### ReSETT After a Trial
+
+Return to the [keyboard question in Chapter 3](03-design-for-access-and-participation.qmd#when-to-bring-in-the-team). Suppose the student can reach a blank reply space but loses the question once a partner adds text. Ms. Rivera moved the observation number to address a different problem her colleagues encountered. What does the team need to reconsider now?
+
+When an assistive technology team [revisits the SETT questions](https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf), it can **ReSETT** by updating what everyone understands about the student, environments, tasks, and tools (Zabala et al., 2004–2005). Here’s how that could change the next test.
+
+The student shows Ms. Rivera where they lose their place on the classroom device. The family describes how the student uses heading shortcuts at home. The special educator and assistive technology specialist help check whether those shortcuts work in the school’s editor. If they do, Ms. Rivera gives each partner question a descriptive heading and keeps the student’s usual supports in place.
+
+This time, a partner enters a reply before the student tries to return to the question. Can the student find it again, and do they find the new layout useful? The team uses both answers to decide whether to keep the headings. Ms. Rivera still needs the revised explanation to judge the student’s reasoning.
 
 ## Apply It to Your Design
 
@@ -124,6 +136,8 @@ Ask two observers to describe the same short exchange independently. Compare the
 - Document one targeted revision and the evidence you’ll look for in the next test.
 
 ## References and Optional Reading
+
+Zabala, J., Bowser, G., & Korsten, J. (2004–2005). SETT and ReSETT: Concepts for AT implementation. *Closing the Gap, 23*(5). <https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf>
 
 ### Kirkpatrick’s Levels and Broader Evaluation in Professional Development
 

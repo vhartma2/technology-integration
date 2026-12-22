@@ -4,9 +4,7 @@ Ms. Rivera’s students are preparing a recommendation for the school garden tea
 
 You’ll work through those decisions before the lesson goes live. Bring the tool decision record and the accessibility revision you made in Chapters 2 and 3. You’ll add safeguards and give learners practice making a responsible choice of their own.
 
-![Students and Ms. Rivera review sketches and draft materials as they decide what to share about the garden.](../figures/04-rivera-sharing-decisions.png)
-
-*The class considers what its audience needs and what it can share. Illustration of the fictional case.*
+![The class considers what its audience needs and what it can share. Illustration of the fictional case.](../figures/04-rivera-sharing-decisions.png){fig-alt="Students and Ms. Rivera review sketches and draft materials as they decide what to share about the garden."}
 
 ## Learning Outcomes
 
@@ -24,6 +22,17 @@ By the end of this chapter, you can:
 **Digital citizenship** is how people participate in digital communities and take responsibility for the effects of their actions. In the [ISTE Standards for Students](https://iste.org/standards/students), open Standard 1.2, Digital Citizen, for guidance on online interactions, digital identity, well-being, and privacy (International Society for Technology in Education [ISTE], 2024). Start with a decision learners will actually face. In the garden case, students will respond to classmates and decide how to share their findings with a new audience.
 
 Ms. Rivera models two replies to a sample explanation. “You got that wrong” gives the writer little to work with. “You noticed that the sunnier bed dried first. How does that observation support your explanation?” identifies the idea and gives the writer a specific question to consider. She asks students what they would do if they received each reply. Together they identify a useful norm: name the reasoning you’re responding to, then ask a question the writer can use.
+
+::: {.callout-note title="Developmental Considerations"}
+**Who decides what leaves the classroom?** You can give learners a voice in that decision even when you’re the only person who can send a message.
+
+- **Early childhood.** Read back a child’s words about the garden. “Is that what you want the gardeners to know?” Let the child change the message before you share it.
+- **Elementary.** Give partners a printed sample message. Ask them to circle what the garden team needs and explain what they’d leave out.
+- **Middle grades.** Ask students to preview a fictional thread as a recipient. Which comments did the writers expect only a partner to read?
+- **Secondary education.** Invite students to compare the recipient list with the sharing settings. Can they explain who could open the attachment?
+
+Try one of these rehearsals with your learners. Which decision can they explain on their own, and which would you model again?
+:::
 
 ### Practice for Learners
 
@@ -64,6 +73,10 @@ If the critique depends on comments attached to specific passages, the instructo
 ### Safeguards in Context
 
 Choose a safeguard that fits what could happen. Ms. Rivera limits editing to assigned classmates and checks access before class. To support well-being, she gives students time for the exchange in class and tells them when replies are expected. Students can finish the reasoning on paper if the online workflow creates a barrier. For a starting point, use the [Department of Education’s privacy and education technology resources](https://studentprivacy.ed.gov/privacy-and-education-technology) to prepare questions for whoever approves tools in your setting.
+
+::: {.callout-tip title="Connect Your Knowledge"}
+Think about what you’ve learned about [peer relationships in adolescence](https://www.nationalacademies.org/read/25388/chapter/2). A student wants the garden team to hear their idea but hesitates when classmates suggest sharing the thread. How could you ask privately what the student wants to contribute? Ms. Rivera could offer to include the idea in a class summary and let the student check the wording before she sends it.
+:::
 
 **Choose a safeguard you can verify.** A student with the link can invite people outside the class. How would you protect the draft exchange and verify the change?
 
@@ -124,6 +137,8 @@ Teacher planning and requiring students to use AI are separate decisions. Ms. Ri
 
 Before assigning AI, name the thinking learners need to practice and what you’ll use as evidence. Ms. Rivera wants students to explain why an observation supports a claim. She decides students will compose and revise their own explanations. She could still give them a teacher-reviewed AI example to critique as a class. In that activity, students would decide whether the example’s reasoning follows from the supplied evidence.
 
+Would students need their own AI accounts to practice that judgment? Ms. Rivera could distribute an accessible copy of one sample and have everyone mark the claim they’d check. If she wants students to investigate how changing a question affects the output, they could propose revisions while she operates the approved tool. What additional thinking would learners do if they ran the comparison themselves?
+
 #### Accuracy, Access, and Privacy
 
 If learners would interact with AI directly, check approval, age and account requirements, access supports, and what the tool receives and retains. Tell learners what use is permitted and what they should verify. Provide an accessible way to practice the target thinking if some learners cannot use the tool. [UNESCO’s guidance](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) treats privacy and learner agency as considerations when deciding whether and how to use generative AI.
@@ -171,6 +186,8 @@ Add a responsible-use note to your lesson plan and keep it with your tool decisi
 Creative Commons. (n.d.). *Sharing openly, sharing globally*. <https://creativecommons.org/cc-licenses/>
 
 International Society for Technology in Education. (2024). *ISTE standards for students*. <https://iste.org/standards/students>
+
+National Academies of Sciences, Engineering, and Medicine. (2019). *The promise of adolescence: Realizing opportunity for all youth*. The National Academies Press. <https://doi.org/10.17226/25388>
 
 UNESCO. (2023). *Guidance for generative AI in education and research*. <https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research>
 

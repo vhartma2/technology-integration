@@ -6,9 +6,7 @@ If your school uses Google Workspace, you can try the same sequence with [commen
 
 Before teaching, Ms. Rivera revisits the design. She asks where the lesson might create barriers, what options could help students participate, and how she’ll check that those options work. You’ll use the same questions to revise a material or interaction in your lesson.
 
-![One student uses a laptop keyboard while classmates examine a printed alternative and discuss how to reach the reply.](../figures/03-rivera-access-check.png)
-
-*Students check how to participate using the digital and printed materials. Illustration of the fictional case.*
+![Students check how to participate using the digital and printed materials. Illustration of the fictional case.](../figures/03-rivera-access-check.png){fig-alt="One student uses a laptop keyboard while classmates examine a printed alternative and discuss how to reach the reply."}
 
 ## Learning Outcomes
 
@@ -30,6 +28,17 @@ A student who helps grow vegetables at home may recognize how shade affects soil
 
 The same learner’s performance can shift with the subject, the time of day, or the demands of the task. A student who contributes readily to a morning science discussion may want written preparation before an afternoon discussion about an unfamiliar text. A student with a chronic condition may be able to follow a multistep activity one day and need a way to pause and resume on another. Planning options is part of teaching across general and special education settings. Start with choices learners can use as needed and coordinate individualized supports with learners, families, and colleagues as appropriate.
 
+::: {.callout-note title="Developmental Considerations"}
+**Who operates the technology?**
+
+- **Early childhood.** As children explore damp and dry soil, would a photo you take help them revisit a discovery? If they can compare the samples together now, you might leave the camera aside.
+- **Elementary.** Could partners decide what to record while you demonstrate how to enter their observations?
+- **Middle grades.** Would a private rehearsal help students decide what to ask a classmate in a shared document?
+- **Secondary education.** Which decisions about sharing a draft can students manage themselves? Where would a demonstration still help?
+
+Age gives you only part of the picture. Ask two learners in the same class to show you how they’d get started. [NAEYC’s principles of development and learning](https://www.naeyc.org/resources/position-statements/dap/principles) offer guidance for the early years.
+:::
+
 #### Variability the Design Can Anticipate
 
 Ms. Rivera looks at what students must do in order. They need to locate an observation, find a partner’s explanation, and decide what to say in reply. Some will have used threaded comments before. Others may be using that kind of interface for the first time. A short rehearsal with a sample comment could help her learn where students pause. She can also give the two explanations stable written labels so every learner has a way to refer to them.
@@ -38,7 +47,7 @@ Ms. Rivera looks at what students must do in order. They need to locate an obser
 >
 > **Learner variability.** People differ in what they know, what they bring to a task, and what supports help them participate. The same learner’s needs can change with the task or the day. A student might listen to the garden observations in a quiet room and choose written text when they need to compare exact measurements.
 >
-> **The learning-styles myth.** Labels such as “visual learner” and “auditory learner” suggest that each person learns best when instruction matches a fixed type. A preference tells you what someone likes or chooses in a given situation. It does not establish what helps them learn more. In an [experiment comparing an audiobook with written text](https://www.kovacs.com/info250readings/Rogowskyetal.pdf), matching the format to adults’ stated preferences did not improve comprehension (Rogowsky et al., 2015).
+> **The learning-styles myth.** Labels such as “visual learner” and “auditory learner” suggest that each person learns best when instruction matches a fixed type. A preference tells you what someone likes or chooses in a given situation. It does not establish what helps them learn more. In an [experiment comparing an audiobook with written text](https://www.apa.org/pubs/journals/features/edu-a0037478.pdf), matching the format to adults’ stated preferences did not improve comprehension (Rogowsky et al., 2015).
 >
 > **What to do in your lesson.** Offer formats that improve access and suit the content. Let learners choose or use the supports they need, then check what their work shows. Ms. Rivera offers readable text and a read-aloud option for the garden observations. In either format, students use the same criteria to explain how an observation supports a claim.
 
@@ -90,6 +99,24 @@ Ms. Rivera notices that students can read individual entries in the garden log b
 
 Ms. Rivera uses [Consideration 5.1, Use multiple media for communication](https://udlguidelines.cast.org/action-expression/expression-communication/multiple-media/) to decide which response options to offer. Her goal asks for a connection between evidence and a claim. She compares a sample spoken explanation with a sample written explanation and checks whether she can identify that connection in each. Before offering the formats, she checks that students can prepare and submit either one in the time available.
 
+#### Same Goal, Different Design
+
+Ms. Rivera offers three ways to connect a garden observation to an explanation.
+
+![Three ways to work with the garden evidence. Illustration of the fictional case.](../figures/03-garden-choices.png){fig-alt="A student types beside a garden record, partners discuss soil samples over a notebook, and a student compares two garden beds on a printed sheet."}
+
+**Keep the observation close.** A student loses their place each time the comment pane opens. Could they use the keyboard to enter a reply beside Observation 2 and return to the evidence?
+
+**Talk it through.** Partners use the languages they share to discuss why the sunny bed felt dry that afternoon. Each then prepares a spoken or written explanation. A recording helps if they want to replay and revise their reasoning.
+
+**Question the evidence.** A student has already explained how Observation 2 supports faster evaporation. Ms. Rivera sets aside the next practice item. Using the printed morning record, the student considers whether two surfaces that felt damp must have held equal amounts of water.
+
+Students can combine these options. In each response, Ms. Rivera checks how the student connects the observation to the explanation.
+
+::: {.callout-tip title="Connect Your Knowledge"}
+Draw on what you know about multilingual education, differentiation, or gifted education. If a student gives a convincing explanation in conversation but posts only “I agree,” what would you ask before changing the response tool or increasing the challenge? [WIDA’s examples of translanguaging](https://wida.wisc.edu/resources/FB/translanguaging) illustrate how students can use their languages to work through ideas.
+:::
+
 #### Response Options in Digital Storytelling
 
 Suppose the goal is to explain a change in a local habitat using evidence. A learner might make a video with a script or storyboard, record a podcast with interview questions and a transcript, or write a short paper with a labeled diagram. Check whether students already have the tools, time, and production experience their chosen format requires. Offer a manageable path, such as a short written explanation, so every learner can focus on the reasoning. If the objective includes editing a video or conducting an interview, teach and model that skill, provide accessible tools and practice time, and assess it explicitly.
@@ -115,6 +142,29 @@ Write the criteria before settling on formats. Share the same rubric with everyo
 Disability can affect mobility, perception, communication, attention, or stamina, and it may be apparent, nonapparent, chronic, or episodic. A learner with arthritis might use keyboard shortcuts or voice input. A learner with migraines might adjust contrast, listen, or return to the task later. Design choices such as descriptive labels, transcripts, and flexible pacing give learners more control over how they participate. Those features can also help someone in a noisy room or with a temporary injury. Building them in early can reduce the need for individual retrofits. Keep providing individual accommodations when learners need them.
 
 Accessibility is also a civil rights obligation in the United States. Title II of the Americans with Disabilities Act covers public schools and other state and local public institutions. Section 504 of the Rehabilitation Act applies to programs receiving federal financial assistance. Use your institution’s procedures to find out what applies to your materials and whom to ask for help. [U.S. Department of Justice guidance on the web and mobile accessibility rule](https://www.ada.gov/resources/2024-03-08-web-rule/). [Federal Section 504 regulations for education programs](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104).
+
+#### When to Bring in the Team
+
+A student asks Ms. Rivera, “How do I get back to my partner’s question with my keyboard?” Who can help her test the layout with the student’s usual supports?
+
+**Assistive technology (AT)** includes devices and services that help a learner with a disability perform a task. [Joy Zabala’s resources](https://www.joyzabala.com/links-resources) explain how the **SETT Framework** helps a team consider the student, environments, and tasks together before choosing tools.
+
+~~~{=html}
+<figure class="garden-sett" aria-label="SETT in the garden lesson">
+<div class="context">
+<div><strong>Student</strong>How does the learner usually navigate?</div>
+<div><strong>Environments</strong>Which devices and settings are available in class?</div>
+<div><strong>Tasks</strong>Can the learner find a question, reply, and return?</div>
+</div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="tools"><strong>Tools</strong>Which layout, access method, and instruction will the team try together?</div>
+<div class="again"><span aria-hidden="true">↶ </span>ReSETT · What should we revisit after the learner tries it?</div>
+</figure>
+~~~
+
+*Figure 3.1. The team uses what it learns about the student’s work in class to choose supports, then revisits those choices after use. Original diagram based on Zabala, Bowser, and Korsten (2004–2005).*
+
+The student and family describe what works elsewhere. Ms. Rivera brings the garden document. The special educator identifies supports already in place, and an AT specialist helps the student try the reply sequence with those supports. The [individualized education program (IEP) team considers whether the student needs AT devices and services](https://sites.ed.gov/idea/files/Myths-and-Facts-Surrounding-Assistive-Technology-Devices-01-22-2024.pdf). Keep providing required supports during the trial.
 
 ### Accessibility Checks and Supporting Tools
 
@@ -145,6 +195,8 @@ Ms. Rivera adds written labels, then uses read-aloud to check that she can ident
 #### Learner Feedback After Use
 
 Ms. Rivera plans to ask students after the activity, “Where did you pause or need help finding, reading, or responding to an explanation?” She’ll offer a short written response or a private conversation and compare what students report with her test notes. In [Chapter 6](06-teach-evaluate-and-revise.qmd#questions-for-work-with-the-intended-learners), she’ll rehearse the activity and decide what evidence to gather when she teaches it.
+
+To **ReSETT**, the team [revisits the SETT questions](https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf) using what the student reports. If the student can reach a blank reply but loses the question once a partner adds text, what should the team try next?
 
 **Record a check and recheck.** Choose one essential action in a lesson material. Test it with a relevant access method, record what happened, change one thing you control, and repeat the check.
 
@@ -185,9 +237,19 @@ Ask a colleague to attempt the same action using the revised material. Compare t
 
 CAST. (2024). *CAST Universal Design for Learning Guidelines version 3.0*. <https://udlguidelines.cast.org/>
 
+National Association for the Education of Young Children. (2020). *Principles of child development and learning and implications that inform practice*. <https://www.naeyc.org/resources/position-statements/dap/principles>
+
 Rogowsky, B. A., Calhoun, B. M., & Tallal, P. (2015). Matching learning style to instructional method: Effects on comprehension. *Journal of Educational Psychology, 107*(1), 64–78. <https://doi.org/10.1037/a0037478>
 
+U.S. Department of Education. (2024). *Myths and facts surrounding assistive technology devices and services*. <https://sites.ed.gov/idea/files/Myths-and-Facts-Surrounding-Assistive-Technology-Devices-01-22-2024.pdf>
+
+WIDA. (2020, September). *Translanguaging*. <https://wida.wisc.edu/resources/FB/translanguaging>
+
 World Wide Web Consortium. (n.d.). *Easy checks: A first review of web accessibility*. <https://www.w3.org/WAI/test-evaluate/preliminary/>
+
+Zabala, J. S. (n.d.). *SETT & more*. <https://www.joyzabala.com/links-resources>
+
+Zabala, J., Bowser, G., & Korsten, J. (2004–2005). SETT and ReSETT: Concepts for AT implementation. *Closing the Gap, 23*(5). <https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf>
 
 For your next lesson revision, choose the optional reading that matches the work you’re doing. Use the CAST guidelines to find an option for a barrier you’ve identified. Use the Web Accessibility Initiative checks to plan a first review of an essential action in a web-based activity.
 

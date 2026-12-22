@@ -1,0 +1,31 @@
+# Professional Resources for Inclusive Teaching
+
+Start with a decision in your lesson. Choose one question below, follow the resource that fits, and return to your design with a change to try or a question for a colleague. These readings are optional. You can use the [Project Toolkit](project-toolkit.qmd) to keep track of what you learn.
+
+## Who should operate the tool?
+
+**Child development.** Children are comparing two soil samples. Would a photograph help them return to an observation tomorrow? Would taking it interrupt what they’re doing now? Read the section on technology in [NAEYC’s principles of development and learning](https://www.naeyc.org/resources/position-statements/dap/principles). Compare the teacher’s role in two of the [garden activities in Chapter 2](chapters/02-choose-technology-with-purpose.qmd#same-goal-different-design).
+
+**Adolescent development.** A student wants to contribute an idea but hesitates to post it under their name. Use the National Academies’ [summary of *The Promise of Adolescence*](https://www.nationalacademies.org/read/25388/chapter/2) to consider how peers and opportunities to make decisions shape the experience. In [Chapter 4’s sharing rehearsal](chapters/04-teach-digital-citizenship-and-use-technology-responsibly.qmd#modeling-responsible-participation), what could the student decide about audience and timing?
+
+## What might make the task more accessible?
+
+**Universal Design for Learning.** If students lose the observation when a reply opens, try one change to the layout. Use [CAST’s UDL Guidelines 3.0](https://udlguidelines.cast.org/) to explore interaction under Action and Expression. Then try [Chapter 3’s keyboard check](chapters/03-design-for-access-and-participation.qmd#keyboard-navigation) on the revised material.
+
+**Learner variability.** A student might listen to a passage and then use text to compare measurements. Ask what each format helps the student do. [Rogowsky, Calhoun, and Tallal’s study of adult readers (PDF)](https://www.apa.org/pubs/journals/features/edu-a0037478.pdf) helps explain why a stated preference doesn’t establish that matching instruction to a learning style improves comprehension. Revisit [Chapter 3’s examples of variability](chapters/03-design-for-access-and-participation.qmd#variability-the-design-can-anticipate).
+
+## What does the response tell you?
+
+**Multilingual education.** A pair develops an explanation in conversation, but the submitted response contains only a few words. Use [WIDA’s classroom examples of translanguaging](https://wida.wisc.edu/resources/FB/translanguaging) to plan how students could draw on their languages while preparing an individual explanation. Which part of the reasoning would you listen for in [Chapter 5’s exit responses](chapters/05-gather-and-interpret-evidence-of-learning.qmd#same-goal-different-design)?
+
+**Differentiated instruction.** Two students need different follow-up questions. One cites an observation without explaining it. The other explains evaporation without referring to the garden. Read the IRIS Center’s sections on [ongoing assessment and flexible grouping](https://iris.peabody.vanderbilt.edu/module/di/cresource/q1/p02/). Use [responses B and C](chapters/05-gather-and-interpret-evidence-of-learning.qmd#responses-grouped-by-criterion) to decide who might work together today and what evidence would change the grouping tomorrow.
+
+**Gifted education.** A student can already explain why the evidence fits evaporation. Which entries in the log could help them investigate another explanation? Use the National Association for Gifted Children’s [guidance on challenge and differentiation](https://www.nagc.org/news/challenging-gifted-and-advanced-learners-through-differentiated-curriculum--instructional-strategies) to consider depth and pacing. Return to [Chapter 5’s feedback decisions](chapters/05-gather-and-interpret-evidence-of-learning.qmd#feedback-and-instructional-adjustments) to choose an extension that makes the student’s reasoning visible.
+
+## When should you bring in the team?
+
+**Special education and assistive technology.** A student’s usual access method works until a partner enters a reply. Ask the student to show you what changes. Bring the task and an example using fictional text to the colleagues who support access.
+
+- **Plan together.** Use [Joy Zabala’s SETT resources](https://www.joyzabala.com/links-resources) alongside [Chapter 3’s team discussion](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team). What do the student and family know about other settings that could change the trial?
+- **Clarify responsibilities.** The U.S. Department of Education’s [assistive technology myths and facts (PDF)](https://sites.ed.gov/idea/files/Myths-and-Facts-Surrounding-Assistive-Technology-Devices-01-22-2024.pdf) explains how individualized education program teams consider devices and services. Ask your mentor or special educator how to involve the team in your setting.
+- **Revisit the plan.** Read [Zabala, Bowser, and Korsten on SETT and ReSETT (PDF)](https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf). Compare the [Chapter 6 recheck](chapters/06-teach-evaluate-and-revise.qmd#resett-after-a-trial) with the original task. What can you share with [professional colleagues in Chapter 7](chapters/07-lead-and-learn-with-colleagues.qmd#conditions-for-use-and-questions-for-colleagues) using a recreated example?

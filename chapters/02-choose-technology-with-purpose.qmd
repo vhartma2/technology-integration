@@ -4,9 +4,7 @@ Ms. Rivera has a goal for her seventh-grade science lesson. Given two explanatio
 
 In this chapter, you’ll follow Ms. Rivera from a comparison of the two plans to a small tool test. Bring the lesson sketch you made in Chapter 1. Return to the [garden evidence card](01-start-with-a-learning-goal.qmd#garden-evidence-card) when you need the two explanations and the numbered observations. You’ll use your own sketch to decide what a tool would need to make possible for your learners.
 
-![Students compare a garden excerpt on paper with the same material on a laptop while Ms. Rivera listens.](../figures/02-rivera-compare-tools.png)
-
-*Students try two ways to work with the same garden evidence. Illustration of the fictional case.*
+![Students try two ways to work with the same garden evidence. Illustration of the fictional case.](../figures/02-rivera-compare-tools.png){fig-alt="Students compare a garden excerpt on paper with the same material on a laptop while Ms. Rivera listens."}
 
 ## Learning Outcomes
 
@@ -50,9 +48,7 @@ Ms. Rivera brings those forms of knowledge together by anchoring each explanatio
 
 **Contextual knowledge (XK)** is what a teacher knows about the settings that shape a decision. [Mishra’s explanation and updated TPACK diagram](https://punyamishra.com/2019/04/17/reimagining-context-in-tpack-new-article/) make this knowledge explicit (Mishra, 2019). Knowing that a school has devices, for example, helps Ms. Rivera plan only if she also knows when students can use them and what those devices can run.
 
-![Three overlapping circles show technology, pedagogy, and content knowledge, with contextual knowledge surrounding them.](../figures/02-tpack-xk.png)
-
-*Figure 2.1. Technological and pedagogical knowledge overlap as TPK. Technological and content knowledge overlap as TCK. Pedagogical and content knowledge overlap as PCK. TPACK is the overlap of all three. Contextual knowledge (XK) surrounds the domains and informs their use. Original illustration based on Mishra and Koehler (2006) and Mishra (2019).*
+![Figure 2.1. Technological and pedagogical knowledge overlap as TPK. Technological and content knowledge overlap as TCK. Pedagogical and content knowledge overlap as PCK. TPACK is the overlap of all three. Contextual knowledge (XK) surrounds the domains and informs their use. Original illustration based on Mishra and Koehler (2006) and Mishra (2019).](../figures/02-tpack-xk.png){fig-alt="Three overlapping circles show technology, pedagogy, and content knowledge, with contextual knowledge surrounding them."}
 
 #### Immediate, Proximal, and Distal Contexts
 
@@ -62,15 +58,17 @@ Brianza et al. (2022) describe three levels. In the **immediate context**, Ms. R
 
 *Sample reasoning.* I’d model a reply that asks a partner to connect the observation to the claim, then have pairs practice aloud. School approval addresses one question about context. A model and a practice turn address what students need to do with the tool.
 
+::: {.callout-tip title="Connect Your Knowledge"}
+Think of a classroom routine you’ve seen learners manage together. Who chooses the evidence, who records it, and who gets a chance to question it? If one partner always handles the device, how could you tell what each partner understands? Use [Mishra’s discussion of context](https://punyamishra.com/2019/04/17/reimagining-context-in-tpack-new-article/) to identify one detail you’d check before borrowing the routine.
+:::
+
 ## SAMR and Task Design
 
 ### Four Ways Technology Changes a Task
 
 **SAMR** stands for substitution, augmentation, modification, and redefinition. In his [introduction to SAMR](https://www.hippasus.com/rrpweblog/archives/2014/01/15/SAMRABriefContextualizedIntroduction.pdf), Puentedura (2014) uses these categories to describe how adding technology can change a task. To apply the framework, describe what learners do in the version you’re starting with and in the version you’re considering. Here the starting point is a paper excerpt and a brief partner discussion.
 
-![SAMR groups substitution and augmentation under enhancement, and modification and redefinition under transformation.](../figures/02-samr.png)
-
-*Figure 2.2. Substitution keeps the task’s function the same. Augmentation improves a function within the same basic task. Modification enables substantial redesign. Redefinition makes a new task possible. Use the model to compare what learners do and judge which change fits the goal. Original illustration based on Puentedura (2014).*
+![Figure 2.2. Substitution keeps the task’s function the same. Augmentation improves a function within the same basic task. Modification enables substantial redesign. Redefinition makes a new task possible. Use the model to compare what learners do and judge which change fits the goal. Original illustration based on Puentedura (2014).](../figures/02-samr.png){fig-alt="SAMR groups substitution and augmentation under enhancement, and modification and redefinition under transformation."}
 
 #### Substitution and Augmentation
 
@@ -119,17 +117,33 @@ A **feature** is something a tool has or does. An **affordance** is an action th
 
 Test the claim you’re relying on. Suppose a vendor says a tool “supports collaboration.” Ms. Rivera asks a second pair to find a saved question, locate the observation it refers to, and use it in a revision. That test can tell her whether collaboration is workable in her classroom. A claim that the tool improves learning calls for evidence about learning as well. Ask what was measured, who participated, and how closely their task and setting match yours. For a longer adoption, check cost, setup time, support, and whether you can keep or export needed materials if access changes. [Better Edtech Buying](https://cms-live-media.iste.org/Better-Edtech-Buying_-A-Practical-Guide-_Revised-Edition.pdf) offers a guide for weighing evidence and costs at a larger scale.
 
-The [Partnership for 21st Century Learning](https://static.battelleforkids.org/documents/p21/p21_framework_definitionsbfk.pdf) groups four learning and innovation skills as the **4Cs**. Use the ones that matter for your goal. In the garden lesson, **critical thinking** is judging whether an observation supports an explanation. **Communication** is making that connection clear to a partner. **Collaboration** is using a partner’s question to strengthen the explanation. **Creativity** could come into play later when students design a follow-up comparison. Ms. Rivera looks for evidence of the first three in the peer exchange.
+The [Partnership for 21st Century Learning](https://www.battelleforkids.org/wp-content/uploads/2023/11/P21_Framework_DefinitionsBFK.pdf) groups four learning and innovation skills as the **4Cs**. Use the ones that matter for your goal. In the garden lesson, **critical thinking** is judging whether an observation supports an explanation. **Communication** is making that connection clear to a partner. **Collaboration** is using a partner’s question to strengthen the explanation. **Creativity** could come into play later when students design a follow-up comparison. Ms. Rivera looks for evidence of the first three in the peer exchange.
 
-![Critical thinking judges what the evidence supports. Communication explains reasoning clearly. Collaboration builds on others’ contributions. Creativity generates and tests new ideas.](../figures/02-four-cs.png)
-
-*Figure 2.3. The 4Cs in the Partnership for 21st Century Learning framework.*
+![Figure 2.3. The 4Cs in the Partnership for 21st Century Learning framework.](../figures/02-four-cs.png){fig-alt="Critical thinking judges what the evidence supports. Communication explains reasoning clearly. Collaboration builds on others’ contributions. Creativity generates and tests new ideas."}
 
 Use **Do No Harm** as a check before committing to a tool. Ask who could be excluded, what information learners would have to share, and whether the tool introduces avoidable risks or burdens. Decide which concern you can address and which would lead you to use another approach. For example, if an external tool requires personal accounts without school approval, Ms. Rivera can use an approved shared space or a paper exchange. The [AECT Code of Professional Ethics](https://www.aect.org/get-involved/professional-ethics) offers a starting point for considering access, privacy, and safe participation. Chapters 3 and 4 show how to check those concerns in practice.
 
 #### Technology-Supported and Low-Tech Options
 
 She could use a school-supported shared text, if available, or exchange paper excerpts with space for a response and revision. Imagine a colleague sharing a workflow where students post an explanation, reply, and revise. Ms. Rivera can borrow that sequence and try it in both formats. She records which idea came from the colleague and checks whether it fits her learners and schedule.
+
+#### Same Goal, Different Design
+
+What makes you think one garden bed is drier than the other? In each setting, learners use an observation to support a claim. Notice who handles the materials and what the technology contributes.
+
+![Four ways to investigate the garden beds. Illustrations of possible classroom arrangements.](../figures/02-garden-across-levels.png){fig-alt="Children handle soil, a teacher holds a tablet for two children, partners discuss a laptop display, and students compare a printed record beside the beds."}
+
+**Early childhood.** Children squeeze a little soil from each bed. One child opens a hand and says, “This one’s drier. It fell apart.” The teacher asks the child to show what happened with the other sample. Both samples are right there. Stopping to photograph them would interrupt the comparison.
+
+**Elementary.** Back indoors, a teacher brings up two garden photos on a tablet. Partners use the photos to identify each bed and consult their notes about how the soil felt. Which detail in their notes supports their choice? A photo alone can’t tell them how damp the soil felt.
+
+**Middle grades.** Ms. Rivera’s students can attach a question to a numbered observation. One partner asks, “Were both beds checked at the same time?” The other can return to the entry and revise the claim to specify when the sunny bed felt drier. Saving the question helps if the pair returns to it later.
+
+**Secondary education.** At the beds, partners use a printed copy of the log to check whether their claim holds on both days. They decide what a new observation could add. If several classes contribute observations over a month, a shared table could help them compare entries from the same time of day.
+
+::: {.callout-note title="Developmental Considerations"}
+**Which part should learners manage?** Try switching two arrangements. Children who know the garden well might choose the photos for a class discussion. Older students using an unfamiliar shared table might ask you to model how to retrieve a row. What would you watch for before handing over the controls? [NAEYC’s guidance on development and learning](https://www.naeyc.org/resources/position-statements/dap/principles) can help you weigh when technology adds to hands-on exploration in the early years.
+:::
 
 #### Start with the Institutional Ecosystem
 
@@ -202,6 +216,8 @@ Brianza, E., Schmid, M., Tondeur, J., & Petko, D. (2022). Situating TPACK: A sys
 Mishra, P. (2019). Considering contextual knowledge: The TPACK diagram gets an upgrade. *Journal of Digital Learning in Teacher Education, 35*(2), 76–78. <https://doi.org/10.1080/21532974.2019.1588611>
 
 Mishra, P., & Koehler, M. J. (2006). Technological pedagogical content knowledge: A framework for teacher knowledge. *Teachers College Record, 108*(6), 1017–1054. <https://doi.org/10.1111/j.1467-9620.2006.00684.x>
+
+National Association for the Education of Young Children. (2020). *Principles of child development and learning and implications that inform practice*. <https://www.naeyc.org/resources/position-statements/dap/principles>
 
 Puentedura, R. R. (2014). *SAMR: A contextualized introduction* [Presentation slides]. Hippasus. <https://www.hippasus.com/rrpweblog/archives/2014/01/15/SAMRABriefContextualizedIntroduction.pdf>
 

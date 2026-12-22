@@ -16,6 +16,8 @@ I also revisited the original outline after drafting. Computational thinking was
 
 The book uses diagrams to explain models and decisions, and narrative illustrations to show the people doing the work. We first used OpenAI image generation to draft two scenes: the class collecting observations and the students presenting at Green Day. I reviewed those scenes before extending the same style and character details to the other chapters. I wanted the illustrations to reflect a diverse class and show students in active roles, including gathering evidence, trying different ways to participate, and presenting their reasoning. The characters and scenes are fictional.
 
+The illustrated comparisons began with a question about the same garden lesson. What could change while the goal stayed the same? We tried the comparison within one class in Chapter 3 before applying it across educational levels in Chapter 2 and to assessment in Chapter 5. The SETT diagram uses text that rearranges on a small screen so readers can follow the questions in order.
+
 Each chapter illustration has a caption and alt text. The model diagrams have text explanations in the chapters, and the [attribution ledger](attribution-ledger.qmd) credits the frameworks they draw on. Readers can follow the garden investigation through the evidence card and the chapter text.
 
 ## Try the workflow on a smaller project

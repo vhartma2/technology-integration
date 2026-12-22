@@ -2,6 +2,8 @@
 
 Copy the records below into a document you can edit. Use one lesson throughout the book and add to the records as you learn more. The chapter links lead to completed examples you can consult before drafting your own.
 
+If a choice depends on something you don’t yet know about a learner, consult [Professional Resources for Inclusive Teaching](professional-resources.qmd). Use the relevant record below to note what you’ll check or whom you’ll ask. Keep individual support details private.
+
 To practice writing and testing a repeatable procedure, use the fictional [garden observation spreadsheet](resources/garden-observations.xlsx) or [CSV](resources/garden-observations.csv) with the [Chapter 2 worked rule](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds). Instructors can use the [facilitation guide and answer key](resources/garden-observations-facilitation.qmd).
 
 ## Lesson Sketch

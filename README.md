@@ -6,6 +6,12 @@ This folder is the Quarto edition of *What Does the Tool Make Possible?*. Make w
 - `index.qmd` is the home page. The chapter files are in `chapters/`. A `.qmd` file is a text file you can edit like Markdown.
 - `figures/` holds the artwork. `resources/` holds the sample data and its facilitation guide.
 
+## Prelaunch review
+
+The editable book lives here. The parent folder’s Markdown chapters are earlier drafts. Use Quarto 1.11.9 for parity with the deployment workflow. Run `quarto render --to html` locally and open `_book/index.html`. No push is needed. A push to main triggers deployment. Wait for explicit release approval. Set the semester baseline separately when the semester begins.
+
+Check the resource collection from the home page, contents and toolkit. Test the Chapter 3 glossary buttons with the keyboard, the return to ReSETT in Chapter 6, and the three comparisons on narrow screens. Keep shared layout rules in reading.css. Use native note and tip callouts, descriptive captions and explicit fig-alt attributes.
+
 ## Preview a change
 
 1. Install [Quarto](https://quarto.org/docs/download/).

@@ -1,0 +1,21 @@
+main.content { overflow-wrap: anywhere; }
+@media (max-width: 600px) { main.content table { width:100%; } }
+.garden-sett{color:#142f40;background:#f6f9fa;padding:1rem;border-radius:.6rem;margin:1rem 0}
+.garden-sett .context{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.6rem}
+.garden-sett .context div,.garden-sett .tools{padding:.75rem;background:#e6eff2;border:1px solid #97bdc9;border-radius:.5rem}
+.garden-sett strong{display:block;text-transform:uppercase;font-size:.9em;letter-spacing:.04em}
+.garden-sett .tools{background:#dbf0ed;text-align:center}
+.garden-sett .arrow,.garden-sett .again{text-align:center;color:#075f58;font-weight:600}
+.garden-sett .again{margin-top:.65rem}
+
+/* Allow room between navigation targets when labels wrap. */
+#quarto-sidebar .sidebar-item-text.sidebar-link {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+}
+#quarto-sidebar .sidebar-link:focus-visible,
+main.content :is(a, button):focus-visible {
+  outline: 3px solid #075f58;
+  outline-offset: 2px;
+}

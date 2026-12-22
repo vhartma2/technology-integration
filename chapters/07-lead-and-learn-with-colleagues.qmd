@@ -4,9 +4,7 @@
 
 The lesson began with each student explaining how one observation supported a claim. While preparing the planting recommendation, students reopen the shared document. A pair finds a question that classmates saved beside Observation 2: “Do we get the same pattern on Day 2?” They use the [Chapter 2 comparison rule](02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds) on Observations 2 and 4 from the [garden evidence card](01-start-with-a-learning-goal.qmd#garden-evidence-card). On both days, the sunny bed was dry to the touch by 2 p.m. while the shaded bed was still damp. The pair adds that comparison to the class’s recommendation. Ms. Rivera asks her department colleagues how to share the evidence at Green Day and use an audience question to improve the plan.
 
-![The same four students present their garden recommendation at Green Day. Two gesture toward a display of the garden beds while a family member raises a hand.](../figures/07-rivera-green-day.png)
-
-*Students present their planting recommendation and take questions at Green Day. Illustration of the fictional case.*
+![Students present their planting recommendation and take questions at Green Day. Illustration of the fictional case.](../figures/07-rivera-green-day.png){fig-alt="The same four students present their garden recommendation at Green Day. Two gesture toward a display of the garden beds while a family member raises a hand."}
 
 ## Learning Outcomes
 
@@ -30,6 +28,10 @@ When a practice exposes a gap that available tools can’t address, bring the le
 #### Learners, Goal, and Setting
 
 A colleague’s account can give you a plausible idea. Before you adopt it, compare who the learners are, what the activity asks them to do, and what the setting provides. The showcase took a full period and had several adult facilitators. Ms. Rivera’s class has a short Green Day assembly slot. The students will speak to other students and visiting families. The garden team is there to decide whether to act on the recommendation. Ms. Rivera moves the revision to the next class and gives the audience a way to ask questions without signing in.
+
+::: {.callout-tip title="Connect Your Knowledge"}
+Draw on what you know about multilingual education. A visitor asks a question in a language the facilitator doesn’t understand. What would you arrange in advance with a multilingual educator or interpreter so the class can use that question? Rehearse how you’ll confirm the visitor’s meaning before someone enters it in the shared document. [WIDA’s classroom examples](https://wida.wisc.edu/resources/FB/translanguaging) offer ideas for drawing on the languages people use.
+:::
 
 #### Adaptation and Local Testing
 
@@ -57,6 +59,12 @@ The class uses a simple process you can repeat with another lesson:
 2. **Save one question that could change the claim.** The facilitator writes the family member’s question next to the observation table in the shared school document. Audience members can ask aloud or hand in a written question.
 3. **Revise and plan a follow-up.** Back in class, pairs add a proposed revision beside the same table and question. The class agrees to recommend a small first planting in the bed that stayed damp longer and to treat that choice as provisional. The garden team agrees to use the recommendation for the first planting. On several rain-free days, students plan to give the beds equal amounts of water, measure starting soil moisture at the same depth in both beds, and repeat the measurement at the same times. They’ll note differences in starting moisture and compare days with similar starting readings before deciding whether to follow the same planting plan.
 
+::: {.callout-note title="Developmental Considerations"}
+**Who carries the audience’s question back to class?** In early childhood, you might read the question aloud beside the garden beds and ask children to show what they’d check. In an elementary class, partners could select a question and dictate a note for you to save.
+
+At Green Day, an adult records the question so Ms. Rivera’s middle grades students can concentrate on the evidence. In secondary education, students might moderate questions themselves or ask a facilitator to help while they prepare a response. Which role would your learners like to try? What would they need to practice first?
+:::
+
 #### What the Shared Document Made Possible
 
 Ms. Rivera returns to her [Chapter 2 tool decision record](02-choose-technology-with-purpose.qmd#the-tool-decision-record). She chose a shared document so pairs could find the same observation, respond to each other, and revise during class. The thread was hard to navigate in her access check, so she tried labeled reply spaces. When a colleague lost time in the [Chapter 6 rehearsal](06-teach-evaluate-and-revise.qmd#trial-observations-and-original-criteria), she put the observation number beside each explanation. In class, pairs could use those numbers to point to the same evidence when they replied.
@@ -72,6 +80,8 @@ When Ms. Rivera shares the practice with colleagues, she brings a recreated init
 #### Conditions for Use and Questions for Colleagues
 
 A useful share gives colleagues enough context to judge the idea for themselves. Explain the task, what helped it work, and what you would check in a different setting. End with a question that makes it easy for someone to offer advice or evidence. “Any thoughts?” can produce a broad reaction. “How do you give students an equally usable way to take part when audience questions arrive in different formats?” gives colleagues a problem they can help you investigate.
+
+If you want advice about access, bring a sample colleagues can try. Ms. Rivera could put a fictional question and reply in a copy of the labeled layout from [Chapter 6](06-teach-evaluate-and-revise.qmd#resett-after-a-trial). She might ask an assistive technology specialist, “How could a student using a keyboard return to the question after the reply grows to several lines?” Colleagues can investigate the navigation problem while the learner’s individual support details stay with the team.
 
 **Prepare a share someone can use.** Read Ms. Rivera’s example. What could you adapt, and what would you ask her before trying it?
 
@@ -115,5 +125,7 @@ In Chapter 1, Ms. Rivera wanted students to explain how one observation supports
 International Society for Technology in Education. (2024). *ISTE standards for educators*. <https://iste.org/standards/educators>
 
 Wenger-Trayner, E., & Wenger-Trayner, B. (2015). *Communities of practice: A brief introduction*. <https://wenger-trayner.dreamhosters.com/introduction-to-communities-of-practice/>
+
+WIDA. (2020, September). *Translanguaging*. <https://wida.wisc.edu/resources/FB/translanguaging>
 
 Use the [introduction to communities of practice](https://wenger-trayner.dreamhosters.com/introduction-to-communities-of-practice/) to examine a group you already learn with. Identify its shared concern, how members learn together, and one practice or resource you could contribute.

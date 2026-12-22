@@ -6,11 +6,9 @@ A colleague suggests **shared annotation**, an approach in which students attach
 
 You’ll follow this fictional lesson through the book. In this chapter, you’ll define a learning challenge, write a goal, and decide what would count as evidence. You’ll use those decisions in Chapter 2 to compare ways to teach the lesson and test a tool before choosing it.
 
-![Four students compare soil in sunny and shaded raised beds. One records observations while the others inspect the soil and Ms. Rivera listens.](../figures/01-rivera-garden-observations.png)
+![Ms. Rivera’s students collect observations in the school garden. Illustration of the fictional case.](../figures/01-rivera-garden-observations.png){fig-alt="Four students compare soil in sunny and shaded raised beds. One records observations while the others inspect the soil and Ms. Rivera listens."}
 
-*Ms. Rivera’s students collect observations in the school garden. Illustration of the fictional case.*
-
-### Garden Evidence Card
+## Garden Evidence Card
 
 The class checked the beds at the same times on two days. These are the observations they recorded.
 
@@ -39,6 +37,12 @@ By the end of this chapter, you can:
 
 Start with information that could change a decision. A short sample of learner work can help you identify what students already do independently and where they need support. A quick conversation with learners might reveal that they understand a task when they discuss it with a partner but struggle to express the same reasoning in writing. If you’re designing for a group you haven’t taught, record what you know, what you’re assuming, and what you could ask or check before teaching.
 
+::: {.callout-note title="Developmental Considerations"}
+**What have you actually observed?** Two seventh graders leave the explanation box blank. One has grown vegetables for years and wants to show you how the soil feels. The other can enter a comment quickly but wonders why the morning observations matter.
+
+Ask each student, “Which detail would you show a partner, and what would you say about it?” Give them time to point, talk, write, or use their usual communication supports. What do you learn about their reasoning that you couldn’t tell from their grade level or the empty box?
+:::
+
 ### A Challenge Worth Addressing
 
 A **learning challenge** is a specific difficulty or opportunity for growth that instruction can address. Ms. Rivera considers two descriptions of the challenge: “Students need a way to share annotations” and “Students can cite a relevant detail and need practice explaining how it supports an explanation.” The second gives her something to teach. It also gives her a way to compare possible activities, including partner discussion, individual written reasoning, and shared annotation.
@@ -48,6 +52,10 @@ Keep the challenge small enough to address in the time you have. “Improve scie
 **Clarify the learning challenge.** A colleague says, “They need a more engaging way to read.” What would you ask before choosing a tool?
 
 *Sample reasoning.* I’d ask what students do now and where their work suggests a difficulty. In this case, students can quote a relevant detail. I’d ask them to explain the link aloud or in a short response. If they can explain it when prompted, I might revise the directions before changing the activity. If they struggle to explain it across response formats, I’d model the reasoning and give them a chance to practice it.
+
+::: {.callout-tip title="Connect Your Knowledge"}
+Think about what you’ve learned about peer relationships in adolescence. A student explains an idea to you privately but hesitates to share it with the class. How could you find out whether the audience matters before choosing where students will post their work? The National Academies’ [overview of adolescence](https://www.nationalacademies.org/read/25388/chapter/2) offers a starting point for thinking about the social setting.
+:::
 
 ## Learning Goals and Standards
 
@@ -63,6 +71,8 @@ For one lesson, you may also hear this kind of goal called a **learning objectiv
 
 Ms. Rivera’s first draft is “Students will understand how observations support explanations.” She asks herself what students could do to show that understanding and revises it: “Given two explanations and the class’s garden observations, students will explain how one observation supports one of the explanations.” A written or spoken response could make that thinking available to her. Both formats can be judged by the same criteria.
 
+If a student dictates a response, Ms. Rivera can write it down and read it back for confirmation. If a student types it independently, she can ask the same follow-up question. “What does that detail help you explain?” In either arrangement, the student supplies the connection.
+
 ### Standards and the Thinking They Require
 
 #### From a Standard to a Lesson Goal
@@ -75,9 +85,7 @@ Ms. Rivera uses [Practice 7 of the Next Generation Science Standards, Engaging i
 
 The revised **Bloom’s Taxonomy** gives teachers a vocabulary for describing what learners are thinking about and what they do with that knowledge. The **knowledge dimension** includes facts, concepts, procedures, and knowledge of how you think and learn. The **cognitive process dimension** describes what learners do with that knowledge, such as recalling it or judging how well it fits a new situation. [Krathwohl’s overview of the revised taxonomy](https://ocw.metu.edu.tr/pluginfile.php/9009/mod_resource/content/1/s15430421tip4104_2.pdf) explains how the two dimensions work together (Krathwohl, 2002).
 
-![Revised Bloom’s Taxonomy shows six cognitive processes alongside four kinds of knowledge.](../figures/01-blooms-taxonomy.png)
-
-*Figure 1.1. Revised Bloom’s Taxonomy combines two dimensions. The cognitive processes are remember, understand, apply, analyze, evaluate, and create. The knowledge categories are factual, conceptual, procedural, and metacognitive. An objective can pair any suitable process and knowledge category. Original illustration based on Krathwohl (2002).*
+![Figure 1.1. Revised Bloom’s Taxonomy combines two dimensions. The cognitive processes are remember, understand, apply, analyze, evaluate, and create. The knowledge categories are factual, conceptual, procedural, and metacognitive. An objective can pair any suitable process and knowledge category. Original illustration based on Krathwohl (2002).](../figures/01-blooms-taxonomy.png){fig-alt="Revised Bloom’s Taxonomy shows six cognitive processes alongside four kinds of knowledge."}
 
 | Kind of thinking | Example from the garden lesson |
 |---|---|
@@ -155,6 +163,8 @@ Justify one consequential choice in your sketch using evidence about your learne
 ## References and Optional Reading
 
 Krathwohl, D. R. (2002). A revision of Bloom’s taxonomy: An overview. *Theory Into Practice, 41*(4), 212–218. <https://doi.org/10.1207/s15430421tip4104_2>
+
+National Academies of Sciences, Engineering, and Medicine. (2019). *The promise of adolescence: Realizing opportunity for all youth*. The National Academies Press. <https://doi.org/10.17226/25388>
 
 NGSS Lead States. (2013). *Appendix F: Science and engineering practices in the Next Generation Science Standards*. <https://www.nextgenscience.org/sites/default/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf>
 

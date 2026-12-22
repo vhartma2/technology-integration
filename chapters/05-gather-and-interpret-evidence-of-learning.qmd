@@ -4,9 +4,7 @@ Ms. Rivera can count how many students entered a reply in the shared garden docu
 
 Before teaching, Ms. Rivera tries out her assessment with a set of fictional responses. She wants to know what the prompt will reveal, how she’ll organize what she collects, and what she’ll do when an answer is incomplete. Bring your Chapter 1 lesson sketch. You’ll build an assessment and decide how you’d act on the evidence it could produce.
 
-![Ms. Rivera listens as a student explains an observation aloud, with short written responses on the table.](../figures/05-rivera-listens-to-evidence.png)
-
-*An explanation gives Ms. Rivera evidence she can use to plan feedback. Illustration of the fictional case.*
+![An explanation gives Ms. Rivera evidence she can use to plan feedback. Illustration of the fictional case.](../figures/05-rivera-listens-to-evidence.png){fig-alt="Ms. Rivera listens as a student explains an observation aloud, with short written responses on the table."}
 
 ## Learning Outcomes
 
@@ -39,9 +37,7 @@ Ms. Rivera plans to ask the first question while students work and use the secon
 
 #### One Response, Two Uses
 
-![An exit response can guide the next lesson, document what students demonstrated, or serve both purposes.](../figures/05-one-response-two-uses.png)
-
-*Figure 5.1. One response can serve formative and summative purposes, depending on how the evidence is used.*
+![Figure 5.1. One response can serve formative and summative purposes, depending on how the evidence is used.](../figures/05-one-response-two-uses.png){fig-alt="An exit response can guide the next lesson, document what students demonstrated, or serve both purposes."}
 
 The diagram starts with one exit response and branches by how Ms. Rivera uses it. If she uses the response to plan a short lesson and gives students time to revise, that use is formative. If she uses it to record what students demonstrated at the end of the lesson, that use is summative. She can do both with the same response.
 
@@ -65,6 +61,20 @@ Choose a way to gather evidence that learners can use and that gives you enough 
 The replies can serve another purpose. Ms. Rivera plans to ask pairs to save one question worth revisiting alongside its observation number. A question such as “Do we get the same pattern on Day 2?” can guide a comparison when the class prepares its recommendation. She’ll use the exit slip to judge what each student can explain and the saved question to plan what the class investigates together next.
 
 Plan how you’ll handle missing work. A blank may mean the learner ran out of time, could not reach the response field, or chose to pass. Record it as **no evidence yet** and follow up. Keep any identifiable records in the setting your institution authorizes for them. If you share an example for discussion, follow the safeguards you developed in Chapter 4.
+
+#### Same Goal, Different Design
+
+How much of a student’s thinking would you need to keep? Ms. Rivera considers three ways to collect an individual exit response. In each, she needs a relevant observation and the student’s explanation of how it supports the claim.
+
+![Three ways to gather an individual garden explanation. Illustration of the fictional case.](../figures/05-garden-exit-responses.png){fig-alt="One student points to the shaded bed while explaining, another dictates as Ms. Rivera writes, and a third types a response on a laptop."}
+
+**Listen and take a note.** A student points to the shaded bed and says, “This one was still damp at two. The sunny one might have warmed up and lost water faster.” Ms. Rivera notes which bed “this one” refers to and marks both criteria. She has enough for tomorrow’s grouping without making an audio recording.
+
+**Take dictation.** If the student will revise the explanation tomorrow, a check mark won’t give them much to work with. Ms. Rivera writes the student’s words on an exit slip and reads them back for confirmation. She leaves any gaps in the reasoning for the student to address.
+
+**Keep the learner’s own entry.** A student uses a keyboard to enter an explanation in a private response field. Before choosing the form, Ms. Rivera checks whether students can retrieve their own words for revision without opening classmates’ responses.
+
+Which record would you keep if you wanted to compare the first explanation with the revision? What could you still learn from the teacher’s brief note?
 
 ### Patterns and Exceptions
 
@@ -95,6 +105,10 @@ To **interpret** a response is to explain what it suggests about the learning go
 
 For response C, she would take a different next step. The learner explains a relevant scientific idea. She can ask which garden observation would help them apply that idea. If more evidence would help, she might offer a brief follow-up conversation or invite the learner to annotate an observation and explain the connection.
 
+::: {.callout-tip title="Connect Your Knowledge"}
+For response D, what would you ask before offering more science instruction? Draw on multilingual education or special education. Ask the learner to show you where they stopped. They might want to [rehearse an idea using languages they know](https://wida.wisc.edu/resources/FB/translanguaging). If the form won’t accept input from their usual communication device, offer a working response option and ask the special educator or assistive technology specialist to help test the form.
+:::
+
 ### Feedback and Instructional Adjustments
 
 **Feedback** is information learners can use to understand how their work relates to a goal and what to do next. Useful feedback clarifies the goal, names something about the current work, and gives the learner a way forward ([Hattie & Timperley, 2007](https://assess.ucr.edu/sites/default/files/2019-02/hattietimperley_2007.pdf)). For response B, Ms. Rivera might write: “You chose a relevant observation. Add a sentence explaining how the sunnier conditions could affect water loss.” She sets aside time to add the sentence and asks the learner to check it against the two criteria. She can then read the revision to see whether the feedback helped the learner make the link.
@@ -104,6 +118,10 @@ Decide whether to respond to an individual, a group, or the whole class. If seve
 **Choose a next move.** Several learners write responses like B. One writes a response like C. What would you do next, and what would you ask learners to produce so you can tell whether it helped?
 
 *Sample reasoning.* I’d model how to add a reasoning sentence for the learners who already chose relevant evidence. I’d ask the learner with the general idea to select an observation and explain why it fits. I’d check the revised responses for the same two criteria.
+
+::: {.callout-tip title="Connect Your Knowledge"}
+**What would stretch the reasoning in response A?** Draw on [differentiation for gifted and advanced learners](https://www.nagc.org/news/challenging-gifted-and-advanced-learners-through-differentiated-curriculum--instructional-strategies). If the student already connects the observation to evaporation, use the shared log to investigate a competing explanation. “Could the sunny bed have started with less water? Which measurement would help you decide?” Listen for what the student thinks the log can establish. That answer can guide your next question.
+:::
 
 #### AI as a Feedback Rehearsal
 
@@ -151,5 +169,9 @@ Trade assessment plans with a colleague. Each of you writes a fictional response
 Black, P., & Wiliam, D. (2009). Developing the theory of formative assessment. *Educational Assessment, Evaluation and Accountability, 21*(1), 5–31. <https://doi.org/10.1007/s11092-008-9068-5>
 
 Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research, 77*(1), 81–112. <https://doi.org/10.3102/003465430298487>
+
+National Association for Gifted Children. (2026, January 1). *Challenging gifted & advanced learners through differentiated curriculum & instructional strategies*. <https://www.nagc.org/news/challenging-gifted-and-advanced-learners-through-differentiated-curriculum--instructional-strategies>
+
+WIDA. (2020, September). *Translanguaging*. <https://wida.wisc.edu/resources/FB/translanguaging>
 
 Use [Black and Wiliam’s discussion of formative assessment](https://www.bates.edu/research/files/2018/07/Black-Wiliam2009_Article_DevelopingTheTheoryOfFormative.pdf) to identify who can act on evidence in one lesson. Think of a decision the teacher can make, one a peer can help with, and one a learner can make independently.

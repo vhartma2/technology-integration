@@ -35,6 +35,7 @@
     - [A Rule for Comparing the Garden Beds](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds)
 - [Tool Testing and Selection](chapters/02-choose-technology-with-purpose.qmd#tool-testing-and-selection)
   - [Selection Criteria and Alternatives](chapters/02-choose-technology-with-purpose.qmd#selection-criteria-and-alternatives)
+    - [Same Goal, Different Design](chapters/02-choose-technology-with-purpose.qmd#same-goal-different-design)
     - [Start with the Institutional Ecosystem](chapters/02-choose-technology-with-purpose.qmd#start-with-the-institutional-ecosystem)
   - [A Test from the Learner’s Position](chapters/02-choose-technology-with-purpose.qmd#a-test-from-the-learners-position)
   - [A Provisional Choice](chapters/02-choose-technology-with-purpose.qmd#a-provisional-choice)
@@ -49,8 +50,10 @@
   - [Engagement](chapters/03-design-for-access-and-participation.qmd#engagement)
   - [Representation](chapters/03-design-for-access-and-participation.qmd#representation)
   - [Action and Expression](chapters/03-design-for-access-and-participation.qmd#action-and-expression)
+    - [Same Goal, Different Design](chapters/03-design-for-access-and-participation.qmd#same-goal-different-design)
 - [Accessibility in Practice](chapters/03-design-for-access-and-participation.qmd#accessibility-in-practice)
   - [Why Accessibility Matters](chapters/03-design-for-access-and-participation.qmd#why-accessibility-matters)
+    - [When to Bring in the Team](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team)
   - [Accessibility Checks and Supporting Tools](chapters/03-design-for-access-and-participation.qmd#accessibility-checks-and-supporting-tools)
   - [Revision, Rechecking, and Learner Feedback](chapters/03-design-for-access-and-participation.qmd#revision-rechecking-and-learner-feedback)
 - [Apply It to Your Design](chapters/03-design-for-access-and-participation.qmd#apply-it-to-your-design)
@@ -80,6 +83,7 @@
   - [Formative and Summative Uses](chapters/05-gather-and-interpret-evidence-of-learning.qmd#formative-and-summative-uses)
 - [Evidence Collection and Organization](chapters/05-gather-and-interpret-evidence-of-learning.qmd#evidence-collection-and-organization)
   - [Ways to Gather Responses](chapters/05-gather-and-interpret-evidence-of-learning.qmd#ways-to-gather-responses)
+    - [Same Goal, Different Design](chapters/05-gather-and-interpret-evidence-of-learning.qmd#same-goal-different-design)
   - [Patterns and Exceptions](chapters/05-gather-and-interpret-evidence-of-learning.qmd#patterns-and-exceptions)
 - [Interpretation and Feedback](chapters/05-gather-and-interpret-evidence-of-learning.qmd#interpretation-and-feedback)
   - [Responses in Relation to Criteria](chapters/05-gather-and-interpret-evidence-of-learning.qmd#responses-in-relation-to-criteria)
@@ -97,6 +101,7 @@
 - [Targeted Revision](chapters/06-teach-evaluate-and-revise.qmd#targeted-revision)
   - [What to Retain, Change, or Replace](chapters/06-teach-evaluate-and-revise.qmd#what-to-retain-change-or-replace)
   - [Rationale and Next Test](chapters/06-teach-evaluate-and-revise.qmd#rationale-and-next-test)
+    - [ReSETT After a Trial](chapters/06-teach-evaluate-and-revise.qmd#resett-after-a-trial)
 - [Apply It to Your Design](chapters/06-teach-evaluate-and-revise.qmd#apply-it-to-your-design)
 - [Optional reading · Kirkpatrick’s Levels and Broader Evaluation in Professional Development](chapters/06-teach-evaluate-and-revise.qmd#kirkpatricks-levels-and-broader-evaluation-in-professional-development)
 
@@ -110,9 +115,11 @@
   - [Ms. Rivera Learns with Professional Colleagues](chapters/07-lead-and-learn-with-colleagues.qmd#ms-rivera-learns-with-professional-colleagues)
 - [Apply It to Your Design](chapters/07-lead-and-learn-with-colleagues.qmd#apply-it-to-your-design)
 
-## Back matter
+## Resources and Credits
 
 - [Project Toolkit](project-toolkit.qmd)
-- [How This Book Was Made](how-this-book-was-made.qmd)
+- [Facilitate the Garden Data Activity](resources/garden-observations-facilitation.qmd)
+- [Professional Resources for Inclusive Teaching](professional-resources.qmd)
 - [Glossary](glossary.qmd)
+- [How This Book Was Made](how-this-book-was-made.qmd)
 - [Attribution ledger](attribution-ledger.qmd)

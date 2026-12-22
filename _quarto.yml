@@ -28,13 +28,14 @@ book:
       chapters:
         - project-toolkit.qmd
         - resources/garden-observations-facilitation.qmd
+        - professional-resources.qmd
         - glossary.qmd
         - how-this-book-was-made.qmd
         - attribution-ledger.qmd
 
 format:
   html:
-    css: glossary-popovers.css
+    css: [glossary-popovers.css, reading.css]
     filters:
       - glossary-popovers.lua
     toc: true

@@ -14,6 +14,7 @@ Find a term below, then follow the chapter link for the explanation and an examp
 | Algorithm | A precise sequence of steps for carrying out a task. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds) |
 | Alignment | The fit among a learning goal, the activity, and what learner work reveals. | [Chapter 1](chapters/01-start-with-a-learning-goal.qmd) · The Learning Activity |
 | Assessment | A way to gather and interpret evidence about learning. | [Chapter 5](chapters/05-gather-and-interpret-evidence-of-learning.qmd) · Evidence That Matches the Goal |
+| Assistive technology (AT) | Devices and services that help a learner with a disability perform a task. | [Chapter 3](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team) · When to Bring in the Team |
 | Attribution | Credit given for another person’s work. | [Chapter 4](chapters/04-teach-digital-citizenship-and-use-technology-responsibly.qmd) · Terms for Reuse |
 | Augmentation | A tool replacement that adds a functional improvement to the same basic task. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Substitution and Augmentation |
 | Barrier to participation | A feature of the task, materials, or setting that makes it harder for someone to take part. | [Chapter 3](chapters/03-design-for-access-and-participation.qmd) · Barriers in the Learning Environment |
@@ -62,9 +63,11 @@ Find a term below, then follow the chapter link for the explanation and an examp
 | Redefinition | A change that makes possible a task the earlier arrangement could not support. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Modification and Redefinition |
 | Representation | How learners access and make sense of information. | [Chapter 3](chapters/03-design-for-access-and-participation.qmd) · Representation |
 | Representative task | A small piece of the lesson that captures an important action learners will need to do. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Learner Permissions and Devices |
+| ReSETT | Revisiting the SETT questions together to update a team’s understanding and plan for using assistive technology. | [Chapter 3](chapters/03-design-for-access-and-participation.qmd#learner-feedback-after-use) · Learner Feedback After Use |
 | SAMR | A framework that describes how technology changes a task through substitution, augmentation, modification, or redefinition. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Four Ways Technology Changes a Task |
 | Security | How accounts, files, and systems are protected from unauthorized access or changes. | [Chapter 4](chapters/04-teach-digital-citizenship-and-use-technology-responsibly.qmd) · Accounts, Permissions, and Data |
 | Selection criteria | Conditions an option needs to meet for a particular lesson. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Criteria for the Learning Goal and Context |
+| SETT Framework | Joy Zabala’s approach to collaborative assistive technology decisions. The team considers the Student, Environments, and Tasks before selecting Tools. | [Chapter 3](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team) · When to Bring in the Team |
 | Shared annotation | Attaching comments to specific passages in a text so others can read and respond to them. | [Chapter 1](chapters/01-start-with-a-learning-goal.qmd) · Opening case |
 | Substitution | A tool replacement that keeps the task’s function the same. | [Chapter 2](chapters/02-choose-technology-with-purpose.qmd) · Substitution and Augmentation |
 | Summative assessment | Use of evidence to judge what learners achieved at a particular point. | [Chapter 5](chapters/05-gather-and-interpret-evidence-of-learning.qmd) · Formative and Summative Uses |

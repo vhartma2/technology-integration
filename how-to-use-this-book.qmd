@@ -6,9 +6,7 @@ You’ll also follow Ms. Rivera, a fictional seventh-grade science teacher. Her 
 
 ## One lesson across seven chapters
 
-![Seven chapters move from setting a goal through tool testing, access, responsible use, evidence, revision, and professional sharing. A return arrow shows that evidence can send you back to earlier decisions.](figures/00-lesson-design-map.png)
-
-*Figure. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it. For example, a trial might reveal that an extra login limits participation or that a tool collects more data than the activity needs.*
+![Figure. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it. For example, a trial might reveal that an extra login limits participation or that a tool collects more data than the activity needs.](figures/00-lesson-design-map.png){fig-alt="Seven chapters move from setting a goal through tool testing, access, responsible use, evidence, revision, and professional sharing. A return arrow shows that evidence can send you back to earlier decisions."}
 
 | Chapter | Topics | What to carry forward |
 |---|---|---|
@@ -29,6 +27,14 @@ Try the short practice tasks before reading the sample reasoning or observation 
 Use the [Project Toolkit](project-toolkit.qmd) for copy-ready records that carry your project from the first lesson sketch through assessment, tool and access decisions, a teaching trial, and sharing with others. For the Chapter 2 comparison activity, use the [worked rule and downloadable garden log](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds).
 
 You can work with tools and materials already available in your setting. If you’re preparing to teach and can’t try the lesson with its intended learners, rehearse one important part with a colleague. Record what that rehearsal shows and what you still need to learn from the intended learners.
+
+### Questions to bring to your design
+
+- **Developmental Considerations** asks what you know about learners and what you still need to check. Try the questions with learners of different ages and with two learners in the same class.
+- **Same Goal, Different Design** compares [educational levels](chapters/02-choose-technology-with-purpose.qmd#same-goal-different-design), [participation in one classroom](chapters/03-design-for-access-and-participation.qmd#same-goal-different-design), and [ways to collect evidence](chapters/05-gather-and-interpret-evidence-of-learning.qmd#same-goal-different-design). Ask what stays constant as the design changes.
+- **Connect Your Knowledge** invites you to apply what you’ve learned in other courses or classrooms. If a topic is new to you, choose a short reading from [Professional Resources for Inclusive Teaching](professional-resources.qmd).
+
+When a decision calls for help from a team, follow the [assistive technology example](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team) into [Chapter 6’s recheck](chapters/06-teach-evaluate-and-revise.qmd#resett-after-a-trial). Use these examples as you work on the existing project records.
 
 ## If you’re teaching with this book
 

@@ -6,6 +6,12 @@ This folder is the Quarto edition of *What Does the Tool Make Possible?*. Make w
 - `index.qmd` is the home page. The chapter files are in `chapters/`. A `.qmd` file is a text file you can edit like Markdown.
 - `figures/` holds the artwork. `resources/` holds the sample data and its facilitation guide.
 
+## Faculty resources
+
+[Download the faculty starter kit](https://github.com/vhartma2/technology-integration/raw/refs/heads/main/faculty/Faculty-starter-kit.zip) or [choose the PDF, editable Word guide or revised Codex skill separately](faculty/). The one-page guide includes prompts for creating and revising open textbooks across disciplines.
+
+The revised [Open Textbook Draft skill by David Wiley](https://github.com/kalendar/open-textbook-draft) retains its [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/). See the [adaptation and reuse notes](faculty/#attribution-and-reuse).
+
 ## Prelaunch review
 
 The editable book lives here. The parent folder’s Markdown chapters are earlier drafts. Use Quarto 1.11.9 for parity with the deployment workflow. Run `quarto render --to html` locally and open `_book/index.html`. No push is needed. A push to main triggers deployment. Wait for explicit release approval. Set the semester baseline separately when the semester begins.

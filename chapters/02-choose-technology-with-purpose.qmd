@@ -209,7 +209,11 @@ Find a colleague’s or educator community’s example of a similar task. Identi
 - SAMR helps you describe how the learner’s task changes.
 - A small test can inform a provisional choice. Keep the criteria so you can evaluate the choice after use.
 
-## References and Optional Reading
+## Optional Reading
+
+**Contextual knowledge.** What could change your choice of tool if you taught the same lesson in another setting? [Mishra’s short article on contextual knowledge](https://punyamishra.com/2019/04/17/reimagining-context-in-tpack-new-article/) can help you identify a condition you’d want to check.
+
+## References {#references-and-optional-reading}
 
 Brianza, E., Schmid, M., Tondeur, J., & Petko, D. (2022). Situating TPACK: A systematic literature review of context as a domain of knowledge. *Contemporary Issues in Technology and Teacher Education, 22*(4), 707–753. <https://citejournal.org/wp-content/uploads/2022/10/v22i4General1.pdf>
 
@@ -220,5 +224,3 @@ Mishra, P., & Koehler, M. J. (2006). Technological pedagogical content knowledge
 National Association for the Education of Young Children. (2020). *Principles of child development and learning and implications that inform practice*. <https://www.naeyc.org/resources/position-statements/dap/principles>
 
 Puentedura, R. R. (2014). *SAMR: A contextualized introduction* [Presentation slides]. Hippasus. <https://www.hippasus.com/rrpweblog/archives/2014/01/15/SAMRABriefContextualizedIntroduction.pdf>
-
-For a closer look at XK, read Mishra’s short article. Use it to identify one thing you need to know about your setting that you would miss if you considered the tool and teaching approach alone.

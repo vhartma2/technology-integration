@@ -160,12 +160,14 @@ Justify one consequential choice in your sketch using evidence about your learne
 - An observable goal identifies the thinking or performance learners will demonstrate.
 - The activity and evidence should both match the goal. Bring that alignment into your technology decision.
 
-## References and Optional Reading
+## Optional Reading
+
+**Learning goals.** How could two tasks on the same topic ask students to think in different ways? Use [Krathwohl’s overview of the revised taxonomy (PDF)](https://ocw.metu.edu.tr/pluginfile.php/9009/mod_resource/content/1/s15430421tip4104_2.pdf) to compare the knowledge and thinking each task calls for.
+
+## References {#references-and-optional-reading}
 
 Krathwohl, D. R. (2002). A revision of Bloom’s taxonomy: An overview. *Theory Into Practice, 41*(4), 212–218. <https://doi.org/10.1207/s15430421tip4104_2>
 
 National Academies of Sciences, Engineering, and Medicine. (2019). *The promise of adolescence: Realizing opportunity for all youth*. The National Academies Press. <https://doi.org/10.17226/25388>
 
 NGSS Lead States. (2013). *Appendix F: Science and engineering practices in the Next Generation Science Standards*. <https://www.nextgenscience.org/sites/default/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf>
-
-For a deeper comparison of learning goals, read Krathwohl’s overview of the revised taxonomy. Use its discussion of knowledge and cognitive processes to compare two tasks that cover the same topic but ask learners to think in different ways.

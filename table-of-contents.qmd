@@ -43,7 +43,7 @@
 
 ## [3. Design for Access and Participation](chapters/03-design-for-access-and-participation.qmd)
 
-- [Learner Variability](chapters/03-design-for-access-and-participation.qmd#learner-variability)
+- [Part 1. Designing for Learner Variability](chapters/03-design-for-access-and-participation.qmd#learner-variability)
   - [Why Variability Is Predictable](chapters/03-design-for-access-and-participation.qmd#why-variability-is-predictable)
   - [Barriers in the Learning Environment](chapters/03-design-for-access-and-participation.qmd#barriers-in-the-learning-environment)
 - [Universal Design for Learning](chapters/03-design-for-access-and-participation.qmd#universal-design-for-learning)
@@ -51,7 +51,7 @@
   - [Representation](chapters/03-design-for-access-and-participation.qmd#representation)
   - [Action and Expression](chapters/03-design-for-access-and-participation.qmd#action-and-expression)
     - [Same Goal, Different Design](chapters/03-design-for-access-and-participation.qmd#same-goal-different-design)
-- [Accessibility in Practice](chapters/03-design-for-access-and-participation.qmd#accessibility-in-practice)
+- [Part 2. Accessibility in Practice](chapters/03-design-for-access-and-participation.qmd#accessibility-in-practice)
   - [Why Accessibility Matters](chapters/03-design-for-access-and-participation.qmd#why-accessibility-matters)
     - [When to Bring in the Team](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team)
   - [Accessibility Checks and Supporting Tools](chapters/03-design-for-access-and-participation.qmd#accessibility-checks-and-supporting-tools)

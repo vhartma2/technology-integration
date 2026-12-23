@@ -164,7 +164,11 @@ Trade assessment plans with a colleague. Each of you writes a fictional response
 - Organize responses so you can identify patterns, exceptions, and missing evidence.
 - Choose a next move that follows from the work, and give learners a chance to act on it.
 
-## References and Optional Reading
+## Optional Reading
+
+**Formative assessment.** Who can act on the evidence you collect? Read [Black and Wiliam’s discussion of formative assessment](https://www.bates.edu/research/files/2018/07/Black-Wiliam2009_Article_DevelopingTheTheoryOfFormative.pdf). Think of a decision the teacher can make, one a peer can help with, and one a learner can make independently.
+
+## References {#references-and-optional-reading}
 
 Black, P., & Wiliam, D. (2009). Developing the theory of formative assessment. *Educational Assessment, Evaluation and Accountability, 21*(1), 5–31. <https://doi.org/10.1007/s11092-008-9068-5>
 
@@ -173,5 +177,3 @@ Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educationa
 National Association for Gifted Children. (2026, January 1). *Challenging gifted & advanced learners through differentiated curriculum & instructional strategies*. <https://www.nagc.org/news/challenging-gifted-and-advanced-learners-through-differentiated-curriculum--instructional-strategies>
 
 WIDA. (2020, September). *Translanguaging*. <https://wida.wisc.edu/resources/FB/translanguaging>
-
-Use [Black and Wiliam’s discussion of formative assessment](https://www.bates.edu/research/files/2018/07/Black-Wiliam2009_Article_DevelopingTheTheoryOfFormative.pdf) to identify who can act on evidence in one lesson. Think of a decision the teacher can make, one a peer can help with, and one a learner can make independently.

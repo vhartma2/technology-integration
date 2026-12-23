@@ -181,7 +181,11 @@ Add a responsible-use note to your lesson plan and keep it with your tool decisi
 - Verify safeguards using the accounts, people, and materials involved in the task.
 - Keep reuse decisions and credits with the resource, and preserve the thinking learners need to practice when considering AI.
 
-## References and Optional Reading
+## Optional Reading
+
+**Student privacy.** What would you ask before using a new service with students? The [U.S. Department of Education’s privacy and education technology resources](https://studentprivacy.ed.gov/privacy-and-education-technology) include a model terms-of-service checklist you can use to prepare questions for your institution’s tool reviewer.
+
+## References {#references-and-optional-reading}
 
 Creative Commons. (n.d.). *Sharing openly, sharing globally*. <https://creativecommons.org/cc-licenses/>
 
@@ -194,5 +198,3 @@ UNESCO. (2023). *Guidance for generative AI in education and research*. <https:/
 U.S. Copyright Office. (2021). *More information on fair use*. <https://www.copyright.gov/fair-use/more-info.html>
 
 U.S. Department of Education. (n.d.). *Privacy and education technology*. <https://studentprivacy.ed.gov/privacy-and-education-technology>
-
-For a deeper review of a tool you’re considering, open the Department of Education’s privacy and education technology page and use its model terms-of-service checklist to identify two questions you would take to your institution’s tool reviewer.

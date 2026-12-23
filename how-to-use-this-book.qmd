@@ -36,9 +36,11 @@ You can work with tools and materials already available in your setting. If you�
 
 When a decision calls for help from a team, follow the [assistive technology example](chapters/03-design-for-access-and-participation.qmd#when-to-bring-in-the-team) into [Chapter 6’s recheck](chapters/06-teach-evaluate-and-revise.qmd#resett-after-a-trial). Use these examples as you work on the existing project records.
 
+Each chapter ends with **Optional Reading** followed by **References**. Choose a reading when you want to explore a question further. The references document the sources used in the chapter.
+
 ## If you’re teaching with this book
 
-Use the chapter activities as checkpoints within one design project. Ask learners to bring a draft decision, a piece of evidence, or a question to discuss. Where reading time is limited, Chapter 3 can be assigned in two parts. Start with learner variability and Universal Design for Learning. Return to **Accessibility in Practice** when readers are ready to test and revise a material or interaction.
+Use the chapter activities as checkpoints within one design project. Ask learners to bring a draft decision, a piece of evidence, or a question to discuss. Where reading time is limited, Chapter 3 can be assigned in two parts. Use [Part 1](chapters/03-design-for-access-and-participation.qmd#learner-variability) to choose a design change and [Part 2](chapters/03-design-for-access-and-participation.qmd#accessibility-in-practice) to test and revise it. Both parts contribute to one access revision record.
 
 Use the completed examples as material for discussion and rehearsal throughout the project:
 

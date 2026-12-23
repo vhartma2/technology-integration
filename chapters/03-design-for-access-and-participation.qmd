@@ -16,7 +16,9 @@ By the end of this chapter, you can:
 2. Use the three principles of Universal Design for Learning to design options that address a barrier and preserve the learning goal.
 3. Investigate an accessibility barrier, revise and recheck a lesson material or interaction, and plan how to learn about remaining barriers after use.
 
-## Learner Variability
+You can read this chapter in two sittings. In [Part 1](#learner-variability), choose a change that could help a learner participate. In [Part 2](#accessibility-in-practice), try that change and decide what to revise. Both parts lead to one [access revision record](#your-access-revision).
+
+## Part 1. Designing for Learner Variability {#learner-variability}
 
 ### Why Variability Is Predictable
 
@@ -133,13 +135,23 @@ Write the criteria before settling on formats. Share the same rubric with everyo
 
 **Test two ways to show the same learning.** Pick an objective and sketch two possible responses in different formats. Apply the same criterion to both. Then check what each format requires of learners: the tools, production skills, time, and access supports. If one format adds a barrier, decide what support you can provide or what option you can offer. If the format is part of the objective, identify the skill you’ll teach and the evidence you’ll use to assess it.
 
-## Accessibility in Practice
+**Pausing here?** When you return for [Part 2](#accessibility-in-practice), bring the material or interaction you want to test. If you’d like to explore a design question first, jump to the [optional readings for Part 1](#reading-part-1).
+
+## Part 2. Accessibility in Practice {#accessibility-in-practice}
 
 ### Why Accessibility Matters
 
-**Accessibility** means people with disabilities can use a material or tool and take part in the activity it supports. A student who can open an excerpt still needs to reach the comment, identify which observation it refers to, and submit a reply. Check the entire path the lesson depends on. Ms. Rivera starts with the path she identified in Chapter 2 and uses sample work in an approved learner view.
+Think about the last time you turned on captions, enlarged the text on your phone, or slowed down a demonstration. What did that adjustment let you do?
 
-Disability can affect mobility, perception, communication, attention, or stamina, and it may be apparent, nonapparent, chronic, or episodic. A learner with arthritis might use keyboard shortcuts or voice input. A learner with migraines might adjust contrast, listen, or return to the task later. Design choices such as descriptive labels, transcripts, and flexible pacing give learners more control over how they participate. Those features can also help someone in a noisy room or with a temporary injury. Building them in early can reduce the need for individual retrofits. Keep providing individual accommodations when learners need them.
+Imagine three people watching a short video of Ms. Rivera comparing the garden beds. A student who is deaf uses captions to follow her explanation. A classmate learning English pauses to connect the word *damp* with what they felt in the garden. An adult taking a course after work watches with the sound off while a child sleeps nearby. The same captions can serve all three. For one learner, missing captions could mean missing the explanation altogether.
+
+**Accessibility** means people with disabilities can use a material or tool and take part in the activity it supports. You won’t always know who encounters a barrier. A learner with chronic pain might type comfortably one day and use voice input the next. A child with low vision might enlarge the garden log, only to find that the bed labels disappear as the page scrolls.
+
+**How common is disability?** In 2022, [more than one in four U.S. adults](https://www.cdc.gov/media/releases/2024/s0716-Adult-disability.html) reported a disability. In 2022–23, [7.5 million students ages 3–21](https://nces.ed.gov/programs/coe/indicator/cgg/students-with-disabilities) received services under the Individuals with Disabilities Education Act, equivalent to 15% of U.S. public school enrollment. The school figure counts students receiving services. Other learners may also encounter barriers.
+
+**What can learners control?** A digital resource can let learners adjust volume, playback speed, text size, and contrast. Try one adjustment while doing the task yourself. If you double the text size, can you still tell which bed was damp at 2 p.m.? The [Web Accessibility Initiative’s short videos](https://www.w3.org/WAI/perspective-videos/) show how accessible features help people in different circumstances.
+
+Ms. Rivera uses sample work in an approved learner view to check the whole exchange. Can students find the observation, follow a partner’s question, and submit a reply with the supports they use? Build in options from the start and continue to provide individual accommodations.
 
 Accessibility is also a civil rights obligation in the United States. Title II of the Americans with Disabilities Act covers public schools and other state and local public institutions. Section 504 of the Rehabilitation Act applies to programs receiving federal financial assistance. Use your institution’s procedures to find out what applies to your materials and whom to ask for help. [U.S. Department of Justice guidance on the web and mobile accessibility rule](https://www.ada.gov/resources/2024-03-08-web-rule/). [Federal Section 504 regulations for education programs](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-I/part-104).
 
@@ -233,11 +245,36 @@ Ask a colleague to attempt the same action using the revised material. Compare t
 - Use engagement, representation, and action and expression to plan options around a common learning goal.
 - Check the full path learners need, revise and recheck it, then use learner feedback to investigate barriers after use.
 
-## References and Optional Reading
+## Optional Reading
+
+Choose a question that matters for your lesson. You can complete the access revision record without these readings.
+
+### Part 1. Designing for Learner Variability {#reading-part-1}
+
+**Design options.** What could you change if a learner loses their place while replying? Explore [CAST’s UDL Guidelines](https://udlguidelines.cast.org/) for an option that keeps the observation and the reply within reach.
+
+**Cognitive variability.** What might two students do differently as they work through the same explanation? Choose either essay by Punya Mishra. Both explore differences in thinking without assigning learners a fixed learning style.
+
+- [Einstein’s Beams and Feynman’s Colors](https://punyamishra.com/2025/10/19/einsteins-beams-and-feynmans-colors-what-we-lost-when-we-debunked-learning-styles/) explores how people describe their own thinking.
+- [Beyond Learning Styles II](https://punyamishra.com/2025/11/17/beyond-learning-styles-ii-your-students-minds-work-nothing-like-yours-and-they-dont-know-it-either/) asks which differences a teacher might miss.
+
+[Return to the start of Part 2](#accessibility-in-practice)
+
+### Part 2. Accessibility in Practice {#reading-part-2}
+
+**Accessibility checks.** Can a learner reach the reply field and return to the passage using a keyboard? The [Web Accessibility Initiative’s Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) can help you check keyboard focus and navigation.
+
+**Assistive technology.** What changes when a partner adds text to the document? [The SETT and ReSETT article by Zabala, Bowser, and Korsten (PDF)](https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf) offers questions a team can revisit after a learner tries a support.
+
+## References {#references-and-optional-reading}
 
 CAST. (2024). *CAST Universal Design for Learning Guidelines version 3.0*. <https://udlguidelines.cast.org/>
 
+Centers for Disease Control and Prevention. (2024, July 16). *CDC data shows over 70 million U.S. adults reported having a disability*. <https://www.cdc.gov/media/releases/2024/s0716-Adult-disability.html>
+
 National Association for the Education of Young Children. (2020). *Principles of child development and learning and implications that inform practice*. <https://www.naeyc.org/resources/position-statements/dap/principles>
+
+National Center for Education Statistics. (2024). *Students with disabilities*. Condition of Education. <https://nces.ed.gov/programs/coe/indicator/cgg/students-with-disabilities>
 
 Rogowsky, B. A., Calhoun, B. M., & Tallal, P. (2015). Matching learning style to instructional method: Effects on comprehension. *Journal of Educational Psychology, 107*(1), 64–78. <https://doi.org/10.1037/a0037478>
 
@@ -247,10 +284,8 @@ WIDA. (2020, September). *Translanguaging*. <https://wida.wisc.edu/resources/FB/
 
 World Wide Web Consortium. (n.d.). *Easy checks: A first review of web accessibility*. <https://www.w3.org/WAI/test-evaluate/preliminary/>
 
+World Wide Web Consortium. (2024, September 17). *Web accessibility perspectives videos: Explore the impact and benefits for everyone*. <https://www.w3.org/WAI/perspective-videos/>
+
 Zabala, J. S. (n.d.). *SETT & more*. <https://www.joyzabala.com/links-resources>
 
 Zabala, J., Bowser, G., & Korsten, J. (2004–2005). SETT and ReSETT: Concepts for AT implementation. *Closing the Gap, 23*(5). <https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf>
-
-For your next lesson revision, choose the optional reading that matches the work you’re doing. Use the CAST guidelines to find an option for a barrier you’ve identified. Use the Web Accessibility Initiative checks to plan a first review of an essential action in a web-based activity.
-
-For a closer look at cognitive variability, read Punya Mishra’s [Einstein’s Beams and Feynman’s Colors](https://punyamishra.com/2025/10/19/einsteins-beams-and-feynmans-colors-what-we-lost-when-we-debunked-learning-styles/). It asks what we can learn from differences in how people think after setting aside learning-style matching. In [Beyond Learning Styles II](https://punyamishra.com/2025/11/17/beyond-learning-styles-ii-your-students-minds-work-nothing-like-yours-and-they-dont-know-it-either/), Mishra explores how those differences can go unnoticed. Use either reading to identify one assumption about how learners experience a task and plan how you could check it.

@@ -135,9 +135,7 @@ Ask two observers to describe the same short exchange independently. Compare the
 - Use the original tool criteria to evaluate performance and gather learner work to investigate learning.
 - Document one targeted revision and the evidence you’ll look for in the next test.
 
-## References and Optional Reading
-
-Zabala, J., Bowser, G., & Korsten, J. (2004–2005). SETT and ReSETT: Concepts for AT implementation. *Closing the Gap, 23*(5). <https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf>
+## Optional Reading
 
 ### Kirkpatrick’s Levels and Broader Evaluation in Professional Development
 
@@ -150,4 +148,8 @@ If you’re designing a workshop or professional learning program, use the [Kirk
 | **3. Behavior** | Are participants applying what they learned in their work? | A few weeks later, review a new course material they prepared for their own students. |
 | **4. Results** | What changed for learners or the program? | Over a term, track whether students report fewer barriers in course materials. Consider other changes that could have affected the result. |
 
+## References {#references-and-optional-reading}
+
 Kirkpatrick Partners. (n.d.). *The Kirkpatrick Model*. <https://www.kirkpatrickpartners.com/the-kirkpatrick-model/>
+
+Zabala, J., Bowser, G., & Korsten, J. (2004–2005). SETT and ReSETT: Concepts for AT implementation. *Closing the Gap, 23*(5). <https://www.natenetwork.org/wp-content/uploads/SETT_Implementation_CTG.pdf>

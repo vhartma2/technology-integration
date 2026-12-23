@@ -24,6 +24,16 @@ You can read this chapter in two sittings. In [Part 1](#learner-variability), ch
 
 **Learner variability** is the way learners’ strengths, experiences, and support needs differ across people and shift within the same person. Predictable means you can expect variation and plan for it. You’ll learn more about each learner’s needs by asking them and noticing how they approach the work. CAST’s [research overview](https://udlguidelines.cast.org/more/research-evidence/) connects this approach with disability studies, inclusive education, and teaching that builds on learners’ assets.
 
+#### Who Are We Designing For? {#who-are-we-designing-for}
+
+![Where would you want to know more before choosing a tool?](../figures/03-who-are-we-designing-for.png){fig-alt="A child using a wheelchair sketches bean leaves beside a raised bed. A student wearing a wrist brace speaks into a tablet. An adult reads a phone on a bus."}
+
+**In your K–12 classroom.** One student sketches the shape of a leaf. Another records a description while his wrist heals. If the goal is to notice and describe a change in the plant, what evidence could each student share? What would you ask before deciding whether a tablet would help?
+
+**As an adult learner.** Imagine reviewing those observations on the bus after work. Can you see the details in the sketch on your phone? Can you follow the recording without sound?
+
+**Across ages.** You can see a wrist brace. You might never see fatigue, chronic pain, or an unreliable internet connection. Ask learners what gets in the way and what already works for them.
+
 #### Learner Strengths and Task Demands
 
 A student who helps grow vegetables at home may recognize how shade affects soil. A multilingual student might use ideas from a family conversation to formulate an explanation. A student who uses magnification may have an efficient way to navigate a familiar document and can point out where a new layout breaks that routine. These are resources the class can learn from. Ask what learners already do well and how the task could make room for those strengths.
@@ -143,7 +153,15 @@ Write the criteria before settling on formats. Share the same rubric with everyo
 
 Think about the last time you turned on captions, enlarged the text on your phone, or slowed down a demonstration. What did that adjustment let you do?
 
-Imagine three people watching a short video of Ms. Rivera comparing the garden beds. A student who is deaf uses captions to follow her explanation. A classmate learning English pauses to connect the word *damp* with what they felt in the garden. An adult taking a course after work watches with the sound off while a child sleeps nearby. The same captions can serve all three. For one learner, missing captions could mean missing the explanation altogether.
+[**Different Learners, Shared Benefits**]{#different-learners-shared-benefits}
+
+![One garden video, three reasons to use captions.](../figures/03-shared-benefits.png){fig-alt="Two students at school and a parent beside a sleeping child watch a video of hands holding soil. Each screen shows the caption “The soil is damp.”"}
+
+**In your K–12 classroom.** A student who is deaf uses captions to follow Ms. Rivera’s explanation. A classmate learning English pauses to connect the word *damp* with the soil they felt in the garden.
+
+**As an adult learner.** You might watch the same demonstration after work with the sound off while a child sleeps nearby.
+
+**Try it as the teacher.** Imagine watching with the sound off. If the captions say “The soil is damp,” can students tell *which bed* Ms. Rivera means? If the only clue is a gesture, name the bed in the narration and check that the captions match.
 
 **Accessibility** means people with disabilities can use a material or tool and take part in the activity it supports. You won’t always know who encounters a barrier. A learner with chronic pain might type comfortably one day and use voice input the next. A child with low vision might enlarge the garden log, only to find that the bed labels disappear as the page scrolls.
 

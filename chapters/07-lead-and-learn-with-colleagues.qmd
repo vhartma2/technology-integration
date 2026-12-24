@@ -4,7 +4,9 @@
 
 The lesson began with each student explaining how one observation supported a claim. While preparing the planting recommendation, students reopen the shared document. A pair finds a question that classmates saved beside Observation 2: “Do we get the same pattern on Day 2?” They use the [Chapter 2 comparison rule](02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds) on Observations 2 and 4 from the [garden evidence card](01-start-with-a-learning-goal.qmd#garden-evidence-card). On both days, the sunny bed was dry to the touch by 2 p.m. while the shaded bed was still damp. The pair adds that comparison to the class’s recommendation. Ms. Rivera asks her department colleagues how to share the evidence at Green Day and use an audience question to improve the plan.
 
+::: {#art-rivera-green-day}
 ![Students present their planting recommendation and take questions at Green Day. Illustration of the fictional case.](../figures/07-rivera-green-day.png){fig-alt="The same four students present their garden recommendation at Green Day. Two gesture toward a display of the garden beds while a family member raises a hand."}
+:::
 
 ## Learning Outcomes
 

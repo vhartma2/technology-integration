@@ -2,9 +2,11 @@
 
 Ms. Rivera can count how many students entered a reply in the shared garden document. What she really wants to know is whether each student can explain how an observation supports a claim. A learner may write several replies while still needing help with that connection. Another may offer a strong explanation aloud and leave very little in the shared document.
 
-Before teaching, Ms. Rivera tries out her assessment with a set of fictional responses. She wants to know what the prompt will reveal, how she’ll organize what she collects, and what she’ll do when an answer is incomplete. Bring your Chapter 1 lesson sketch. You’ll build an assessment and decide how you’d act on the evidence it could produce.
+Before teaching, Ms. Rivera tries out her assessment with a set of fictional responses. She wants to know what the prompt will reveal, how she’ll organize what she collects, and what she’ll do when an answer is incomplete. Bring your Chapter 1 lesson outline. You’ll build an assessment and decide how you’d act on the evidence it could produce.
 
+::: {#art-rivera-listens-to-evidence}
 ![An explanation gives Ms. Rivera evidence she can use to plan feedback. Illustration of the fictional case.](../figures/05-rivera-listens-to-evidence.png){fig-alt="Ms. Rivera listens as a student explains an observation aloud, with short written responses on the table."}
+:::
 
 ## Learning Outcomes
 
@@ -37,7 +39,9 @@ Ms. Rivera plans to ask the first question while students work and use the secon
 
 #### One Response, Two Uses
 
+::: {#art-one-response-two-uses}
 ![Figure 5.1. One response can serve formative and summative purposes, depending on how the evidence is used.](../figures/05-one-response-two-uses.png){fig-alt="An exit response can guide the next lesson, document what students demonstrated, or serve both purposes."}
+:::
 
 The diagram starts with one exit response and branches by how Ms. Rivera uses it. If she uses the response to plan a short lesson and gives students time to revise, that use is formative. If she uses it to record what students demonstrated at the end of the lesson, that use is summative. She can do both with the same response.
 
@@ -66,7 +70,9 @@ Plan how you’ll handle missing work. A blank may mean the learner ran out of t
 
 How much of a student’s thinking would you need to keep? Ms. Rivera considers three ways to collect an individual exit response. In each, she needs a relevant observation and the student’s explanation of how it supports the claim.
 
-![Three ways to gather an individual garden explanation. Illustration of the fictional case.](../figures/05-garden-exit-responses.png){fig-alt="One student points to the shaded bed while explaining, another dictates as Ms. Rivera writes, and a third types a response on a laptop."}
+::: {#art-garden-exit-responses}
+![Illustrated example. Three ways to gather an individual garden explanation. Illustration of the fictional case.](../figures/05-garden-exit-responses.png){fig-alt="One student points to the shaded bed while explaining, another dictates as Ms. Rivera writes, and a third types a response on a laptop."}
+:::
 
 **Listen and take a note.** A student points to the shaded bed and says, “This one was still damp at two. The sunny one might have warmed up and lost water faster.” Ms. Rivera notes which bed “this one” refers to and marks both criteria. She has enough for tomorrow’s grouping without making an audio recording.
 

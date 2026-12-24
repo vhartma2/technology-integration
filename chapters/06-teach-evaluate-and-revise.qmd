@@ -4,7 +4,9 @@ Ms. Rivera has seven minutes set aside for students to read a partner’s garden
 
 A small trial gives you a chance to investigate a question like this while you can still change the lesson. Bring your tool decision record and assessment plan. You’ll decide what to observe, what the observations can tell you, and which revision to try next.
 
+::: {#art-rivera-peer-rehearsal}
 ![Ms. Rivera observes a peer rehearsal before trying the activity with students. Illustration of the fictional case.](../figures/06-rivera-peer-rehearsal.png){fig-alt="Two adult colleagues try the garden task at a laptop while Ms. Rivera takes notes on a clipboard."}
+:::
 
 ## Learning Outcomes
 
@@ -86,7 +88,9 @@ Record the before and after, why you made the change, and what would persuade yo
 
 #### From Observation to Recheck
 
+::: {#art-observation-to-recheck}
 ![Figure 6.1. Use an observation from the trial to choose a change, then use the recheck to decide what to revise next.](../figures/06-observation-to-recheck.png){fig-alt="A left-to-right loop connects an observation from the trial, a targeted change, and a recheck that informs the next revision."}
+:::
 
 The figure follows one change from the rehearsal to the next test. A colleague lost time finding the observation, so Ms. Rivera moved the number beside the explanation. She’ll check whether learners can find it independently and still have time to revise. She’ll use that evidence to decide what to do next.
 

@@ -1,0 +1,26 @@
+# Visual Reference Guide
+
+Choose a visual to revisit it in the lesson. For sources and reuse permissions, see the [attribution ledger](attribution-ledger.qmd).
+
+## Figures
+
+Use these frameworks, diagrams, and process maps to plan a lesson or revisit a design decision.
+
+- [Figure 0.1. One Lesson Across Seven Chapters](how-to-use-this-book.qmd#art-lesson-design-map)
+- [Figure 1.1. The two dimensions of revised Bloom’s taxonomy](chapters/01-start-with-a-learning-goal.qmd#art-blooms-taxonomy)
+- [Figure 2.1. How technology, pedagogy, and content knowledge intersect (TPACK)](chapters/02-choose-technology-with-purpose.qmd#art-tpack-xk)
+- [Figure 2.2. Four ways technology can change a task (SAMR)](chapters/02-choose-technology-with-purpose.qmd#art-samr)
+- [Figure 2.3. The 4Cs](chapters/02-choose-technology-with-purpose.qmd#art-four-cs)
+- [Figure 3.1. SETT and ReSETT in the garden lesson](chapters/03-design-for-access-and-participation.qmd#garden-sett)
+- [Figure 5.1. Formative and summative uses of one response](chapters/05-gather-and-interpret-evidence-of-learning.qmd#art-one-response-two-uses)
+- [Figure 6.1. From observation to revision and rechecking](chapters/06-teach-evaluate-and-revise.qmd#art-observation-to-recheck)
+
+## Illustrated Examples
+
+Compare how teachers adapt a task for different learners while keeping the learning goal in view.
+
+- Chapter 2 · [Investigating garden beds across educational levels](chapters/02-choose-technology-with-purpose.qmd#art-garden-across-levels)
+- Chapter 3 · [Who are we designing for?](chapters/03-design-for-access-and-participation.qmd#art-who-are-we-designing-for)
+- Chapter 3 · [Three ways to work with garden evidence](chapters/03-design-for-access-and-participation.qmd#art-garden-choices)
+- Chapter 3 · [Different learners, shared benefits of captions](chapters/03-design-for-access-and-participation.qmd#art-shared-benefits)
+- Chapter 5 · [Three ways to gather an individual explanation](chapters/05-gather-and-interpret-evidence-of-learning.qmd#art-garden-exit-responses)

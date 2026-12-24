@@ -6,11 +6,13 @@ You’ll also follow Ms. Rivera, a fictional seventh-grade science teacher. Her 
 
 ## One lesson across seven chapters
 
-![Figure. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it. For example, a trial might reveal that an extra login limits participation or that a tool collects more data than the activity needs.](figures/00-lesson-design-map.png){fig-alt="Seven chapters move from setting a goal through tool testing, access, responsible use, evidence, revision, and professional sharing. A return arrow shows that evidence can send you back to earlier decisions."}
+::: {#art-lesson-design-map}
+![Figure 0.1. One Lesson Across Seven Chapters. Each chapter advances one lesson design. Return to an earlier decision when a test, learner response, or colleague’s question gives you a reason to reconsider it. For example, a trial might reveal that an extra login limits participation or that a tool collects more data than the activity needs.](figures/00-lesson-design-map.png){fig-alt="Seven chapters move from setting a goal through tool testing, access, responsible use, evidence, revision, and professional sharing. A return arrow shows that evidence can send you back to earlier decisions."}
+:::
 
 | Chapter | Topics | What to carry forward |
 |---|---|---|
-| [1. Start with a Learning Goal](chapters/01-start-with-a-learning-goal.qmd) | Learner context, learning objectives, Bloom’s Taxonomy, alignment | A description of your learners and challenge, an observable goal, and a first sketch of the activity and evidence. |
+| [1. Start with a Learning Goal](chapters/01-start-with-a-learning-goal.qmd) | Learner context, learning objectives, Bloom’s Taxonomy, alignment | A description of your learners and challenge, an observable goal, and a first outline of the activity and evidence. |
 | [2. Choose Technology with Purpose](chapters/02-choose-technology-with-purpose.qmd) | TPACK and contextual knowledge (XK), SAMR, affordances, the 4Cs, Do No Harm, computational thinking | A tool decision record with alternatives, test observations, and criteria to revisit. |
 | [3. Design for Access and Participation](chapters/03-design-for-access-and-participation.qmd) | Learner variability, Universal Design for Learning, accessibility checks | A revised material or interaction and a record of what you checked. |
 | [4. Teach Digital Citizenship and Use Technology Responsibly](chapters/04-teach-digital-citizenship-and-use-technology-responsibly.qmd) | Digital citizenship, privacy, copyright and attribution, generative AI | A responsible-use note covering participation, a safeguard, resource reuse, and an AI decision. |
@@ -24,7 +26,7 @@ If a learner can’t reach the reply field, revisit the tool decision or the des
 
 Try the short practice tasks before reading the sample reasoning or observation notes. In **Apply It to Your Design**, work on the same lesson and carry what you make into the next chapter. Use **Dig Deeper** when you want to examine more evidence, try the idea in a different setting, or invite someone else’s feedback. Optional readings explain what you can use them for.
 
-Use the [Project Toolkit](project-toolkit.qmd) for copy-ready records that carry your project from the first lesson sketch through assessment, tool and access decisions, a teaching trial, and sharing with others. For the Chapter 2 comparison activity, use the [worked rule and downloadable garden log](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds).
+Use the [Project Toolkit](project-toolkit.qmd) for copy-ready records that carry your project from the first lesson outline through assessment, tool and access decisions, a teaching trial, and sharing with others. For the Chapter 2 comparison activity, use the [worked rule and downloadable garden log](chapters/02-choose-technology-with-purpose.qmd#a-rule-for-comparing-the-garden-beds).
 
 You can work with tools and materials already available in your setting. If you’re preparing to teach and can’t try the lesson with its intended learners, rehearse one important part with a colleague. Record what that rehearsal shows and what you still need to learn from the intended learners.
 
@@ -46,7 +48,7 @@ Use the completed examples as material for discussion and rehearsal throughout t
 
 | Reading | During a class meeting or workshop | What learners revise afterward |
 |---|---|---|
-| Chapter 1 · [A Completed Lesson Sketch](chapters/01-start-with-a-learning-goal.qmd#a-completed-lesson-sketch) | Give pairs the garden goal and the sample poll. Ask what each tells them and have pairs rewrite the prompt to capture reasoning. Compare their revisions using the same two criteria. | Have each learner bring their own goal, activity, and evidence into alignment and explain one change. |
+| Chapter 1 · [A Completed Lesson Outline](chapters/01-start-with-a-learning-goal.qmd#a-completed-lesson-sketch) | Give pairs the garden goal and the sample poll. Ask what each tells them and have pairs rewrite the prompt to capture reasoning. Compare their revisions using the same two criteria. | Have each learner bring their own goal, activity, and evidence into alignment and explain one change. |
 | Chapter 2 · [The Tool Decision Record](chapters/02-choose-technology-with-purpose.qmd#the-tool-decision-record) | Assign pairs the same goal and two ways to carry out a brief task. Have them try both, then compare their observations. Ask which observations support a choice and which questions remain open. | Have each learner update their provisional choice and record what they need to check before or after use. |
 | Chapter 3 · [A Completed Access Revision Record](chapters/03-design-for-access-and-participation.qmd#a-completed-access-revision-record) | Give pairs one learner action to check. Have one partner attempt it and the other record the barrier. Ask them to use CAST’s guidelines to choose a change and then repeat the check. | Revise a material from their own lesson and record what changed, what the recheck showed, and what they’ll ask learners after use. |
 | Chapter 4 · [A Completed Responsible-Use Note](chapters/04-teach-digital-citizenship-and-use-technology-responsibly.qmd#a-completed-responsible-use-note) | Give groups a draft message and two audiences, such as the class and a public event. Ask them to identify which details can travel, what needs a check, and what the new audience needs. | Add a safeguard and a way to verify it to their lesson plan. |

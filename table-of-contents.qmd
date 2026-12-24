@@ -120,6 +120,7 @@
 - [Project Toolkit](project-toolkit.qmd)
 - [Facilitate the Garden Data Activity](resources/garden-observations-facilitation.qmd)
 - [Professional Resources for Inclusive Teaching](professional-resources.qmd)
+- [Visual Reference Guide](visual-reference-guide.qmd)
 - [Glossary](glossary.qmd)
 - [How This Book Was Made](how-this-book-was-made.qmd)
 - [Attribution ledger](attribution-ledger.qmd)

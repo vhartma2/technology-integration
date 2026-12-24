@@ -6,7 +6,9 @@ If your school uses Google Workspace, you can try the same sequence with [commen
 
 Before teaching, Ms. Rivera revisits the design. She asks where the lesson might create barriers, what options could help students participate, and how she’ll check that those options work. You’ll use the same questions to revise a material or interaction in your lesson.
 
+::: {#art-rivera-access-check}
 ![Students check how to participate using the digital and printed materials. Illustration of the fictional case.](../figures/03-rivera-access-check.png){fig-alt="One student uses a laptop keyboard while classmates examine a printed alternative and discuss how to reach the reply."}
+:::
 
 ## Learning Outcomes
 
@@ -26,7 +28,9 @@ You can read this chapter in two sittings. In [Part 1](#learner-variability), ch
 
 #### Who Are We Designing For? {#who-are-we-designing-for}
 
-![Where would you want to know more before choosing a tool?](../figures/03-who-are-we-designing-for.png){fig-alt="A child using a wheelchair sketches bean leaves beside a raised bed. A student wearing a wrist brace speaks into a tablet. An adult reads a phone on a bus."}
+::: {#art-who-are-we-designing-for}
+![Illustrated example. Where would you want to know more before choosing a tool?](../figures/03-who-are-we-designing-for.png){fig-alt="A child using a wheelchair sketches bean leaves beside a raised bed. A student wearing a wrist brace speaks into a tablet. An adult reads a phone on a bus."}
+:::
 
 **In your K–12 classroom.** One student sketches the shape of a leaf. Another records a description while his wrist heals. If the goal is to notice and describe a change in the plant, what evidence could each student share? What would you ask before deciding whether a tablet would help?
 
@@ -115,7 +119,9 @@ Ms. Rivera uses [Consideration 5.1, Use multiple media for communication](https:
 
 Ms. Rivera offers three ways to connect a garden observation to an explanation.
 
-![Three ways to work with the garden evidence. Illustration of the fictional case.](../figures/03-garden-choices.png){fig-alt="A student types beside a garden record, partners discuss soil samples over a notebook, and a student compares two garden beds on a printed sheet."}
+::: {#art-garden-choices}
+![Illustrated example. Three ways to work with the garden evidence. Illustration of the fictional case.](../figures/03-garden-choices.png){fig-alt="A student types beside a garden record, partners discuss soil samples over a notebook, and a student compares two garden beds on a printed sheet."}
+:::
 
 **Keep the observation close.** A student loses their place each time the comment pane opens. Could they use the keyboard to enter a reply beside Observation 2 and return to the evidence?
 
@@ -155,7 +161,9 @@ Think about the last time you turned on captions, enlarged the text on your phon
 
 [**Different Learners, Shared Benefits**]{#different-learners-shared-benefits}
 
-![One garden video, three reasons to use captions.](../figures/03-shared-benefits.png){fig-alt="Two students at school and a parent beside a sleeping child watch a video of hands holding soil. Each screen shows the caption “The soil is damp.”"}
+::: {#art-shared-benefits}
+![Illustrated example. One garden video, three reasons to use captions.](../figures/03-shared-benefits.png){fig-alt="Two students at school and a parent beside a sleeping child watch a video of hands holding soil. Each screen shows the caption “The soil is damp.”"}
+:::
 
 **In your K–12 classroom.** A student who is deaf uses captions to follow Ms. Rivera’s explanation. A classmate learning English pauses to connect the word *damp* with the soil they felt in the garden.
 
@@ -180,7 +188,7 @@ A student asks Ms. Rivera, “How do I get back to my partner’s question with 
 **Assistive technology (AT)** includes devices and services that help a learner with a disability perform a task. [Joy Zabala’s resources](https://www.joyzabala.com/links-resources) explain how the **SETT Framework** helps a team consider the student, environments, and tasks together before choosing tools.
 
 ~~~{=html}
-<figure class="garden-sett" aria-label="SETT in the garden lesson">
+<figure id="garden-sett" class="garden-sett" aria-label="SETT in the garden lesson">
 <div class="context">
 <div><strong>Student</strong>How does the learner usually navigate?</div>
 <div><strong>Environments</strong>Which devices and settings are available in class?</div>
@@ -247,7 +255,7 @@ For a college discussion or a staff workshop, the same record could follow a lea
 
 ### Your Access Revision
 
-Revise one material or interaction in your lesson. Add a short record of the revision to your lesson sketch and tool decision record.
+Revise one material or interaction in your lesson. Add a short record of the revision to your lesson outline and tool decision record.
 
 1. **Variability and barrier.** Describe who might encounter a barrier, which design feature creates it, and how it affects the learner’s action.
 2. **UDL option.** Look at the barrier through engagement, representation, and action and expression. Note one question each principle raises. Use the CAST organizer to choose a consideration to act on first. Explain why it takes priority, what you’ll change, and how the change preserves the thinking in your goal.

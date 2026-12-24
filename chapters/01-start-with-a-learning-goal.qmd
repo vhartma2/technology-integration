@@ -6,7 +6,9 @@ A colleague suggests **shared annotation**, an approach in which students attach
 
 You’ll follow this fictional lesson through the book. In this chapter, you’ll define a learning challenge, write a goal, and decide what would count as evidence. You’ll use those decisions in Chapter 2 to compare ways to teach the lesson and test a tool before choosing it.
 
+::: {#art-rivera-garden-observations}
 ![Ms. Rivera’s students collect observations in the school garden. Illustration of the fictional case.](../figures/01-rivera-garden-observations.png){fig-alt="Four students compare soil in sunny and shaded raised beds. One records observations while the others inspect the soil and Ms. Rivera listens."}
+:::
 
 ## Garden Evidence Card
 
@@ -85,7 +87,9 @@ Ms. Rivera uses [Practice 7 of the Next Generation Science Standards, Engaging i
 
 The revised **Bloom’s Taxonomy** gives teachers a vocabulary for describing what learners are thinking about and what they do with that knowledge. The **knowledge dimension** includes facts, concepts, procedures, and knowledge of how you think and learn. The **cognitive process dimension** describes what learners do with that knowledge, such as recalling it or judging how well it fits a new situation. [Krathwohl’s overview of the revised taxonomy](https://ocw.metu.edu.tr/pluginfile.php/9009/mod_resource/content/1/s15430421tip4104_2.pdf) explains how the two dimensions work together (Krathwohl, 2002).
 
+::: {#art-blooms-taxonomy}
 ![Figure 1.1. Revised Bloom’s Taxonomy combines two dimensions. The cognitive processes are remember, understand, apply, analyze, evaluate, and create. The knowledge categories are factual, conceptual, procedural, and metacognitive. An objective can pair any suitable process and knowledge category. Original illustration based on Krathwohl (2002).](../figures/01-blooms-taxonomy.png){fig-alt="Revised Bloom’s Taxonomy shows six cognitive processes alongside four kinds of knowledge."}
+:::
 
 | Kind of thinking | Example from the garden lesson |
 |---|---|
@@ -124,11 +128,11 @@ A submitted highlight tells Ms. Rivera that a learner marked a passage. A commen
 
 *Sample reasoning.* I’d collect the explanation and apply the two criteria. The comments might show where learners participated or which part of the text prompted questions. I’d read their content before drawing conclusions about reasoning.
 
-#### A Completed Lesson Sketch
+#### A Completed Lesson Outline {#a-completed-lesson-sketch}
 
 Ms. Rivera puts the decisions together on one page. The challenge tells her what needs attention. The objective names what students will do. The activity gives them practice, and the evidence gives her a basis for judging what they can do on their own.
 
-| Design decision | Ms. Rivera’s first sketch |
+| Design decision | Ms. Rivera’s first outline |
 |---|---|
 | **Learners and challenge** | Seventh-grade students can point to a relevant detail in discussion. Some need practice explaining how it supports a claim. I’ll check that interpretation by asking students to explain a choice before the lesson. |
 | **Objective and standards connection** | Given two explanations and the garden evidence card, students will explain how one observation supports one explanation. This is one part of the middle-school practice of engaging in argument from evidence. |
@@ -136,13 +140,13 @@ Ms. Rivera puts the decisions together on one page. The challenge tells her what
 | **Evidence and criteria** | Ask each student for a short written or spoken explanation. Check for a relevant observation and a reason that connects it to the chosen claim. |
 | **Why these fit together** | Students practice the connection with a partner and then make a connection of their own that I can assess. |
 
-**Find the mismatch.** Suppose Ms. Rivera replaces the individual explanation with a poll that asks which bed was dry at 2 p.m. What can she learn from the poll, and what evidence would she still need? Write your answer before checking the sample. Then use the same check on your own sketch.
+**Find the mismatch.** Suppose Ms. Rivera replaces the individual explanation with a poll that asks which bed was dry at 2 p.m. What can she learn from the poll, and what evidence would she still need? Write your answer before checking the sample. Then use the same check on your own outline.
 
 *Sample reasoning.* The poll tells me which observation students selected. I’d ask them to follow their selection with one sentence about how it supports an explanation. That gives me evidence of the reasoning in the objective.
 
 ## Apply It to Your Design
 
-Create a one-page sketch for a lesson you could teach, prototype, or discuss with a colleague. Carry it into Chapter 2.
+Create a one-page outline for a lesson you could teach, prototype, or discuss with a colleague. Carry it into Chapter 2.
 
 1. **Learners and challenge.** Describe the learners and setting. Identify a specific challenge and the information that supports your interpretation. Mark one assumption you should check.
 2. **Goal and standard.** Write one observable learning goal. Name the applicable standard or expectation where relevant and explain the connection in a sentence.
@@ -152,7 +156,7 @@ Read the goal, activity, and evidence together. A colleague should be able to ex
 
 ### Dig Deeper
 
-Justify one consequential choice in your sketch using evidence about your learners or relevant scholarship. Explain how that evidence supports the choice, where it leaves uncertainty, and what new information might lead you to revise it.
+Justify one consequential choice in your outline using evidence about your learners or relevant scholarship. Explain how that evidence supports the choice, where it leaves uncertainty, and what new information might lead you to revise it.
 
 ## Key Takeaways
 

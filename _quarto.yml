@@ -7,8 +7,8 @@ project:
 book:
   title: "What Does the Tool Make Possible?"
   subtitle: "A Practical Guide to Integrating Technology for Learning"
-  cover-image: figures/cover-draft-v3.png
-  cover-image-alt: "Cover of What Does the Tool Make Possible?"
+  cover-image: figures/cover-hartman.png
+  cover-image-alt: "What Does the Tool Make Possible? A Practical Guide to Integrating Technology for Learning, by Valerie Hartman, PhD."
   chapters:
     - index.qmd
     - part: "Front Matter"
